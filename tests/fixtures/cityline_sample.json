@@ -1,0 +1,85 @@
+{
+  "utsvEventList": [
+    {
+      "id": 34887,
+      "nameEng": "KYUHYUN ASIA TOUR 'CONTINUE' IN HONG KONG",
+      "nameTc": "KYUHYUN ASIA TOUR 'CONTINUE' IN HONG KONG",
+      "redirectUrl": "https://shows.cityline.com/{pbLang}/2027/kyuhyuncontinue.html",
+      "onSaleTime": 1797649200000,
+      "firstSalesDate": 1796248800000,
+      "accessEndTime": 1805000000000,
+      "venue": { "code": "$$ONLIVE", "nameEng": "On-Live", "nameTc": "線上直播", "region": "OTHERS" },
+      "performingDates": [
+        { "date": 1802606400000, "dateDisplay": "2027-02-14 20:00" }
+      ],
+      "availiablePerfDates": ["20270214"],
+      "enHashTags": ["KYUHYUN", "AsiaWorld-Expo", "HongKong", "show"],
+      "tcHashTags": ["KYUHYUN", "亞洲國際博覽館", "演唱會", "香港"],
+      "config": {
+        "natureTc": "公開發售",
+        "natureEn": "Public Sale",
+        "soldOut": false,
+        "hideInCityline": false,
+        "targetUrlTc": "https://shows.cityline.com/{pbLang}/2027/kyuhyuncontinue.html",
+        "imageUrlTc": "https://shows.cityline.com/images/2026/sample1.jpg",
+        "categoryList": ["shows"],
+        "onSaleEnd": "2027-02-14 18:00"
+      }
+    },
+    {
+      "id": 34886,
+      "nameEng": "KYUpiter MEMBERSHIP Presale: KYUHYUN IN HONG KONG",
+      "nameTc": "KYUpiter 會員優先購票：KYUHYUN 香港演唱會",
+      "redirectUrl": "https://presales.cityline.com/{pbLang}/2027/kyuhyunpre.html",
+      "onSaleTime": 1797213600000,
+      "accessEndTime": 1805000000000,
+      "venue": { "code": "$$ONLIVE", "nameEng": "On-Live", "region": "OTHERS" },
+      "performingDates": [
+        { "date": 1802606400000, "dateDisplay": "2027-02-14 20:00" }
+      ],
+      "enHashTags": ["KYUHYUN", "HongKong"],
+      "tcHashTags": ["KYUHYUN", "亞洲國際博覽館", "演唱會", "香港"],
+      "config": {
+        "natureTc": "會員優先購票",
+        "natureEn": "Membership Presale",
+        "soldOut": true,
+        "hideInCityline": false,
+        "targetUrlTc": "https://presales.cityline.com/{pbLang}/2027/kyuhyunpre.html",
+        "imageUrlTc": "https://shows.cityline.com/images/2026/sample2.jpg",
+        "categoryList": ["presales"],
+        "onSaleEnd": "2027-02-14 18:00"
+      }
+    },
+    {
+      "id": 35196,
+      "nameEng": "TAEMIN WORLD TOUR IN MACAU",
+      "nameTc": "TAEMIN 演唱會澳門站",
+      "redirectUrl": "https://shows.cityline.com/{pbLang}/2027/taeminmacau.html",
+      "onSaleTime": 1797649200000,
+      "venue": { "code": "$$ONLIVE", "region": "OTHERS" },
+      "performingDates": [{ "date": 1802606400000 }],
+      "enHashTags": ["TAEMIN", "Macau", "show"],
+      "tcHashTags": ["TAEMIN", "澳門", "演唱會"],
+      "config": {
+        "natureTc": "公開發售",
+        "soldOut": false,
+        "categoryList": ["shows"]
+      }
+    },
+    {
+      "id": 29840,
+      "nameEng": "KMB Tourist Day Pass",
+      "nameTc": "九巴旅客日票",
+      "redirectUrl": "https://others.cityline.com/{pbLang}/2026/kmbdaypass.html",
+      "onSaleTime": 1784271600000,
+      "venue": { "code": "$$ONLIVE", "region": "OTHERS" },
+      "enHashTags": ["HongKong", "KMB", "Transport"],
+      "tcHashTags": ["香港", "九巴", "巴士", "交通"],
+      "config": {
+        "natureTc": "公開發售",
+        "soldOut": false,
+        "categoryList": ["others"]
+      }
+    }
+  ]
+}

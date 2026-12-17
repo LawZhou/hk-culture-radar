@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11131a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="HK Radar">
+  <title>HK Culture Radar</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>HK Culture Radar</h1>
+          <p id="updated-meta" class="meta-line">Loading Hong Kong listings…</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-sources" class="icon-btn" type="button" aria-label="Source status" title="Source status">
+          <span id="source-dot" class="status-dot ok"></span>
+          <span>Sources</span>
+        </button>
+        <button id="btn-prefs" class="icon-btn" type="button" aria-label="Watchlist and preferred cinemas" title="Preferences">
+          <span>Prefs</span>
+          <span id="prefs-badge" class="mini-badge hidden">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <input
+        id="search-input"
+        type="search"
+        inputmode="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="Search titles, venues, cinemas…"
+        aria-label="Search titles, venues, and cinemas"
+      >
+      <button id="search-clear" class="search-clear hidden" type="button" aria-label="Clear search">×</button>
+    </div>
+
+    <div id="stale-banner" class="stale-banner hidden" role="status"></div>
+  </header>
+
+  <main id="app-main" class="main">
+    <div id="loading-state" class="empty-state">
+      <p>Fetching latest Hong Kong listings…</p>
+    </div>
+
+    <!-- NEW TAB -->
+    <section id="tab-new" class="tab-panel hidden" aria-label="New since last visit">
+      <div class="filter-bar" id="new-filters"></div>
+      <div id="new-visit-note" class="info-strip"></div>
+      <div id="new-content"></div>
+    </section>
+
+    <!-- ANIME TAB -->
+    <section id="tab-anime" class="tab-panel hidden" aria-label="Japanese Anime Cinema">
+      <div class="filter-bar" id="anime-filters"></div>
+      <div id="anime-content"></div>
+      <p class="footnote">
+        Showtimes shown in Asia/Hong_Kong from HKMovie public pages (exact times for the next scheduled day; upcoming dates up to 14 days).
+        Special/bonus tags reflect only what the listing states; social-media-only giveaways are out of scope.
+      </p>
+    </section>
+
+    <!-- CONCERTS TAB -->
+    <section id="tab-concerts" class="tab-panel hidden" aria-label="Hong Kong Concerts">
+      <div class="filter-bar" id="concert-filters"></div>
+      <div id="concerts-content"></div>
+      <p class="footnote">
+        Sorted by next sale date first, then event date (Asia/Hong_Kong). Sale status reflects source data only.
+      </p>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Primary navigation">
+    <button class="tab-btn active" data-tab="new" type="button">
+      <span class="tab-icon" aria-hidden="true">✦</span>
+      <span class="tab-label">New</span>
+      <span id="badge-new" class="tab-count hidden">0</span>
+    </button>
+    <button class="tab-btn" data-tab="anime" type="button">
+      <span class="tab-icon" aria-hidden="true">🎬</span>
+      <span class="tab-label">Anime</span>
+      <span id="badge-anime" class="tab-count hidden">0</span>
+    </button>
+    <button class="tab-btn" data-tab="concerts" type="button">
+      <span class="tab-icon" aria-hidden="true">🎫</span>
+      <span class="tab-label">Concerts</span>
+      <span id="badge-concerts" class="tab-count hidden">0</span>
+    </button>
+  </nav>
+
+  <!-- Preferences Sheet (Watchlist + Preferred Cinemas, stored in localStorage only) -->
+  <div id="sheet-backdrop" class="sheet-backdrop hidden" aria-hidden="true"></div>
+  <aside id="prefs-sheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="prefs-title">
+    <div class="sheet-head">
+      <h2 id="prefs-title">Phone Preferences</h2>
+      <button class="sheet-close" data-close-sheet type="button" aria-label="Close">Done</button>
+    </div>
+    <p class="sheet-note">Stored only in your phone's localStorage — never uploaded or committed to GitHub.</p>
+
+    <div class="pref-block">
+      <h3>Watchlist Keywords</h3>
+      <p class="pref-help">Highlights matching anime or concerts and enables the Watchlist filter.</p>
+      <form id="watchlist-form" class="inline-form">
+        <input id="watchlist-input" type="text" placeholder="e.g. MyGO, YOASOBI, 吹響" autocomplete="off">
+        <button type="submit">Add</button>
+      </form>
+      <div id="watchlist-chips" class="chip-list"></div>
+    </div>
+
+    <div class="pref-block">
+      <h3>Preferred Cinemas</h3>
+      <p class="pref-help">Preferred cinemas appear first in every film's showtimes list.</p>
+      <form id="cinema-form" class="inline-form">
+        <input id="cinema-input" type="text" placeholder="Type cinema name or pick below" autocomplete="off">
+        <button type="submit">Add</button>
+      </form>
+      <div id="cinema-chips" class="chip-list"></div>
+      <details class="cinema-picker">
+        <summary>Pick from currently listed HK cinemas</summary>
+        <div id="cinema-suggestions" class="chip-list"></div>
+      </details>
+    </div>
+
+    <div class="pref-block">
+      <h3>Last Visit Marker</h3>
+      <p id="last-visit-debug" class="pref-help"></p>
+      <button id="btn-reset-visit" class="secondary-btn" type="button">Reset "New since last visit" to 48h ago</button>
+    </div>
+  </aside>
+
+  <!-- Sources Status Sheet -->
+  <aside id="sources-sheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="sources-title">
+    <div class="sheet-head">
+      <h2 id="sources-title">Source Health &amp; Coverage</h2>
+      <button class="sheet-close" data-close-sheet type="button" aria-label="Close">Done</button>
+    </div>
+    <div id="sources-list"></div>
+  </aside>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

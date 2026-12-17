@@ -1,0 +1,75 @@
+name: Refresh Data and Deploy Pages
+
+on:
+  schedule:
+    # Every 6 hours (at minute 17 UTC to avoid top-of-hour load spikes)
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "site/**"
+      - "!site/data/**"
+      - "crawlers/**"
+      - "config/**"
+      - "tests/**"
+      - ".github/workflows/refresh-and-deploy.yml"
+
+permissions: {}
+
+concurrency:
+  group: hk-culture-radar-refresh-deploy
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run parser and history unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Run HK Culture Radar crawlers
+        run: python3 -m crawlers.run_all
+
+      - name: Commit updated JSON state and feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ site/data/radar.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): refresh HK culture listings [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

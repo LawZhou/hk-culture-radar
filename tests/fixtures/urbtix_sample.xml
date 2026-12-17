@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<BATCH>
+  <SEND_DATE>20261217</SEND_DATE>
+  <SYSTEM>URBTIX</SYSTEM>
+  <TOTAL>3</TOTAL>
+  <EVENTS>
+    <EVENT>
+      <ST_DATE>20270120</ST_DATE>
+      <ED_DATE>20270123</ED_DATE>
+      <EVENT_CODE>HU27TLS</EVENT_CODE>
+      <EVENT_EG>Gareth.T Coliseum Concert 2027</EVENT_EG>
+      <EVENT_TC>湯令山 Coliseum 演唱會2027</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15926</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT><EG>Pop Concerts</EG><TC>流行音樂會</TC></MAIN_CAT>
+        <SUB_CAT><EG>Pop Concerts</EG><TC>流行音樂會</TC></SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>HKC</VENUE_CODE>
+        <VENUE_EG>Hong Kong Coliseum</VENUE_EG>
+        <VENUE_TC>香港體育館</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>70101</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-20 20:15</PERFORMANCE_DATETIME>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>70102</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-21 20:15</PERFORMANCE_DATETIME>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270306</ST_DATE>
+      <ED_DATE>20270306</ED_DATE>
+      <EVENT_CODE>HU27PA09</EVENT_CODE>
+      <EVENT_EG>HKPhil: Night of the Ninth</EVENT_EG>
+      <EVENT_TC>香港管弦樂團：貝九之夜</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/14934</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT><EG>Music</EG><TC>音樂</TC></MAIN_CAT>
+        <SUB_CAT><EG>Western Orchestral Music</EG><TC>西樂團音樂</TC></SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>HKCC</VENUE_CODE>
+        <VENUE_EG>Hong Kong Cultural Centre</VENUE_EG>
+        <VENUE_TC>香港文化中心</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>66945</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-06 19:30</PERFORMANCE_DATETIME>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20261201</ST_DATE>
+      <ED_DATE>20270331</ED_DATE>
+      <EVENT_CODE>LCEMP</EVENT_CODE>
+      <EVENT_EG>e-Museum Pass</EVENT_EG>
+      <EVENT_TC>博物館通行證</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/12666</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT><EG>Exhibition</EG><TC>展覽</TC></MAIN_CAT>
+        <SUB_CAT><EG>Exhibition</EG><TC>展覽</TC></SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_EG>-</VENUE_EG>
+        <VENUE_TC>-</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+      </LOCATION>
+      <PERFORMANCES/>
+    </EVENT>
+  </EVENTS>
+</BATCH>

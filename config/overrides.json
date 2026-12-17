@@ -1,0 +1,5 @@
+{
+  "_comment": "Manual anime classification overrides using HKMovie movie UUIDs (from hkmovie6.com/movie/<uuid>). Add IDs to 'allow' to force inclusion as Japanese anime, or 'deny' to exclude completely.",
+  "allow": [],
+  "deny": []
+}
