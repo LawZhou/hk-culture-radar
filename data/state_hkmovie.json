@@ -1,15 +1,15 @@
 {
   "source": "hkmovie",
   "label": "HKMovie",
-  "last_success_at": "2026-12-18T20:46:19+08:00",
-  "last_attempt_at": "2026-12-18T20:46:19+08:00",
+  "last_success_at": "2026-12-19T05:59:32+08:00",
+  "last_attempt_at": "2026-12-19T05:59:32+08:00",
   "status": "ok",
   "stale": false,
   "error": null,
   "meta": {
-    "catalog_total": 200,
-    "details_fetched": 29,
-    "cache_hits": 171,
+    "catalog_total": 201,
+    "details_fetched": 20,
+    "cache_hits": 181,
     "detail_errors": 0,
     "anime_count": 8,
     "possible_anime_count": 12
@@ -65,9 +65,10 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "last_scheduled_date": "2027-01-01",
+      "last_scheduled_date": "2027-01-02",
       "observed_showtime_dates": [
         "2026-12-25"
       ],
@@ -98,8 +99,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:a03002d6-0381-4d6c-9329-0d11449acd3a",
@@ -147,7 +148,7 @@
       "hk_cinema_count": 22,
       "showtimes_next_3d": 25,
       "avg_showtimes_per_day": 25.0,
-      "hkmovie_total_showcount": 135,
+      "hkmovie_total_showcount": 155,
       "showtimes": [
         {
           "cinema_id": "d18f2a50-b453-49a6-b306-978d0423e216",
@@ -235,9 +236,9 @@
           "district": 8,
           "region": 1,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -256,9 +257,9 @@
           "district": 4,
           "region": 1,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -277,9 +278,9 @@
           "district": 13,
           "region": 2,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -298,9 +299,9 @@
           "district": 4,
           "region": 1,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -319,9 +320,9 @@
           "district": 12,
           "region": 2,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -340,9 +341,9 @@
           "district": 5,
           "region": 1,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -641,8 +642,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:049adfc9-3461-4b41-bdeb-e9753ba787fe",
@@ -675,6 +676,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
         "2026-12-28",
         "2026-12-29"
       ],
@@ -685,7 +688,7 @@
       "hk_cinema_count": 17,
       "showtimes_next_3d": 24,
       "avg_showtimes_per_day": 24.0,
-      "hkmovie_total_showcount": 123,
+      "hkmovie_total_showcount": 149,
       "showtimes": [
         {
           "cinema_id": "316935ba-30cc-417b-a03a-c0974cc6025e",
@@ -713,9 +716,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "2D",
+            "英語",
             "I",
-            "英語"
+            "2D"
           ],
           "shows": [
             {
@@ -734,9 +737,9 @@
           "district": 4,
           "region": 1,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -755,9 +758,9 @@
           "district": 11,
           "region": 2,
           "versions": [
+            "I",
             "2D",
-            "粵語",
-            "I"
+            "粵語"
           ],
           "shows": [
             {
@@ -776,9 +779,9 @@
           "district": 2,
           "region": 0,
           "versions": [
-            "2D",
+            "英語",
             "I",
-            "英語"
+            "2D"
           ],
           "shows": [
             {
@@ -947,8 +950,8 @@
           "district": 1,
           "region": 0,
           "versions": [
-            "I",
             "英語",
+            "I",
             "2D"
           ],
           "shows": [
@@ -968,8 +971,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
             "英語",
+            "I",
             "2D"
           ],
           "shows": [
@@ -1094,8 +1097,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:4c06c8d8-4b41-40d2-a39f-44ba0283b852",
@@ -1127,8 +1130,8 @@
       "hkmovie_total_showcount": 3,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:bb96f1e5-3445-4a43-bd8d-4d9de233c298",
@@ -1168,7 +1171,7 @@
       "hk_cinema_count": 4,
       "showtimes_next_3d": 4,
       "avg_showtimes_per_day": 4.0,
-      "hkmovie_total_showcount": 21,
+      "hkmovie_total_showcount": 22,
       "showtimes": [
         {
           "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
@@ -1176,9 +1179,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "2D",
+            "I",
             "日語",
-            "I"
+            "2D"
           ],
           "shows": [
             {
@@ -1256,8 +1259,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:1fbfcd32-82b3-44d3-9de9-3072a17217f8",
@@ -1302,9 +1305,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "2D",
             "日語",
-            "IIA"
+            "IIA",
+            "2D"
           ],
           "shows": [
             {
@@ -1323,9 +1326,9 @@
           "district": 5,
           "region": 1,
           "versions": [
-            "2D",
             "日語",
-            "IIA"
+            "IIA",
+            "2D"
           ],
           "shows": [
             {
@@ -1361,8 +1364,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:8dcd8611-1105-4164-a7f8-8cede6fa2e46",
@@ -1402,7 +1405,7 @@
       "hk_cinema_count": 2,
       "showtimes_next_3d": 3,
       "avg_showtimes_per_day": 3.0,
-      "hkmovie_total_showcount": 11,
+      "hkmovie_total_showcount": 13,
       "showtimes": [
         {
           "cinema_id": "f014532e-2605-4bd3-8054-b288ba458518",
@@ -1410,9 +1413,9 @@
           "district": 3,
           "region": 0,
           "versions": [
+            "I",
             "日語",
             "法語",
-            "I",
             "2D"
           ],
           "shows": [
@@ -1432,9 +1435,9 @@
           "district": 8,
           "region": 1,
           "versions": [
+            "I",
             "日語",
             "法語",
-            "I",
             "2D"
           ],
           "shows": [
@@ -1458,8 +1461,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:0328ceea-5a7b-4784-80e3-da943c3012eb",
@@ -1487,15 +1490,16 @@
         "2026-12-22",
         "2026-12-27",
         "2026-12-30",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "last_scheduled_date": "2027-01-01",
+      "last_scheduled_date": "2027-01-02",
       "observed_showtime_dates": [
         "2026-12-21"
       ],
       "hk_cinema_count": 1,
-      "showtimes_next_3d": 0,
-      "avg_showtimes_per_day": 0.0,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
       "hkmovie_total_showcount": 6,
       "showtimes": [
         {
@@ -1521,8 +1525,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:2ceaa07f-bfbc-44b3-9e9f-e9ec59c400a2",
@@ -1568,10 +1572,10 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "2D",
             "I",
+            "特別場",
             "日語",
-            "特別場"
+            "2D"
           ],
           "shows": [
             {
@@ -1598,9 +1602,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
             "日語",
             "特別場",
+            "I",
             "2D"
           ],
           "shows": [
@@ -1616,8 +1620,94 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
+    },
+    {
+      "id": "hkmovie:1626a28f-6c52-42c6-8d19-4abff6188d87",
+      "uuid": "1626a28f-6c52-42c6-8d19-4abff6188d87",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "突緣其來",
+      "title_en": "All of a Sudden",
+      "release_date": "2027-01-21",
+      "runtime_min": 197,
+      "rating": "IIA",
+      "language": null,
+      "subtitles": null,
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/1626a28f-6c52-42c6-8d19-4abff6188d87",
+      "poster_url": "https://storage.movie6.com/movie/1df83_programPG_7848d6fa-1beb-4a48-be17-55832f4d94fc_1796822552.jpg",
+      "short_note": null,
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "opening_soon",
+      "special_flags": [],
+      "scheduled_dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "last_scheduled_date": "2026-12-27",
+      "observed_showtime_dates": [
+        "2026-12-25"
+      ],
+      "hk_cinema_count": 2,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 4,
+      "showtimes": [
+        {
+          "cinema_id": "bd3eba6c-14f3-4f0d-be4f-360bd8e6ddab",
+          "cinema": "PALACE ifc",
+          "district": 0,
+          "region": 0,
+          "versions": [
+            "英語",
+            "日語",
+            "IIA",
+            "法語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-25T13:00:00+08:00",
+              "date": "2026-12-25",
+              "time": "13:00",
+              "house": "House 4",
+              "price_hkd": 190,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204442"
+            }
+          ]
+        },
+        {
+          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
+          "cinema": "百老匯電影中心",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "英語",
+            "日語",
+            "IIA",
+            "法語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-25T13:00:00+08:00",
+              "date": "2026-12-25",
+              "time": "13:00",
+              "house": "House 1",
+              "price_hkd": 160,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/200279"
+            }
+          ]
+        }
+      ],
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:ce8e53f3-2cfd-452f-a50e-4f92b49e1be5",
@@ -1675,71 +1765,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
-    },
-    {
-      "id": "hkmovie:1626a28f-6c52-42c6-8d19-4abff6188d87",
-      "uuid": "1626a28f-6c52-42c6-8d19-4abff6188d87",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "突緣其來",
-      "title_en": "All of a Sudden",
-      "release_date": "2027-01-21",
-      "runtime_min": 197,
-      "rating": "IIA",
-      "language": null,
-      "subtitles": null,
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/1626a28f-6c52-42c6-8d19-4abff6188d87",
-      "poster_url": "https://storage.movie6.com/movie/1df83_programPG_7848d6fa-1beb-4a48-be17-55832f4d94fc_1796822552.jpg",
-      "short_note": null,
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "opening_soon",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "last_scheduled_date": "2026-12-27",
-      "observed_showtime_dates": [
-        "2026-12-25"
-      ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 0,
-      "avg_showtimes_per_day": 0.0,
-      "hkmovie_total_showcount": 3,
-      "showtimes": [
-        {
-          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
-          "cinema": "百老匯電影中心",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "日語",
-            "IIA",
-            "法語",
-            "英語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-25T13:00:00+08:00",
-              "date": "2026-12-25",
-              "time": "13:00",
-              "house": "House 1",
-              "price_hkd": 160,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/200279"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:9c7f5597-f5a9-46e5-8bca-9436cf7e9b25",
@@ -1800,8 +1827,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:b792a9eb-bc50-49d8-81db-3787f9792cfe",
@@ -1858,8 +1885,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:b5dd5946-9e44-4ccc-8675-b408d574ef43",
@@ -1917,8 +1944,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:26db6f06-3b20-489d-a6ec-1d23612e8226",
@@ -1959,8 +1986,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "IIB",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1976,8 +2003,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:acccf028-e372-43e6-a21e-4bc9d3b8cbcd",
@@ -2011,8 +2038,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:3333705b-1e52-4996-8892-110ef7c1872c",
@@ -2046,8 +2073,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:03fe5434-bfdb-4ab4-a41c-1c3b653911da",
@@ -2081,8 +2108,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-18T06:06:13+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:bfa7c6c3-67ac-4a09-8354-98fe89915330",
@@ -2116,8 +2143,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     },
     {
       "id": "hkmovie:a3432734-2538-49df-b29d-fc07dbe0e5a6",
@@ -2151,8 +2178,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-18T20:46:19+08:00",
-      "fetched_at": "2026-12-18T20:46:19+08:00"
+      "last_seen": "2026-12-19T05:59:32+08:00",
+      "fetched_at": "2026-12-19T05:59:32+08:00"
     }
   ]
 }
