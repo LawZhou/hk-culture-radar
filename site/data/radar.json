@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T14:01:27+08:00",
+    "updated_at": "2026-12-23T21:50:28+08:00",
     "timezone": "Asia/Hong_Kong",
     "retention_days": 180,
     "counts": {
       "anime": 7,
       "possible_anime": 16,
-      "concerts": 132
+      "concerts": 131
     }
   },
   "sources": [
@@ -16,8 +16,8 @@
       "kind": "concerts",
       "status": "ok",
       "stale": false,
-      "count": 38,
-      "last_success_at": "2026-12-23T14:01:27+08:00",
+      "count": 37,
+      "last_success_at": "2026-12-23T21:50:28+08:00",
       "error": null,
       "meta": {
         "endpoint": "utsvEventList.json"
@@ -30,7 +30,7 @@
       "status": "ok",
       "stale": false,
       "count": 94,
-      "last_success_at": "2026-12-23T14:01:27+08:00",
+      "last_success_at": "2026-12-23T21:50:28+08:00",
       "error": null,
       "meta": {
         "batch_date": "20261223"
@@ -43,12 +43,12 @@
       "status": "ok",
       "stale": false,
       "count": 23,
-      "last_success_at": "2026-12-23T14:01:27+08:00",
+      "last_success_at": "2026-12-23T21:50:28+08:00",
       "error": null,
       "meta": {
-        "catalog_total": 195,
-        "details_fetched": 24,
-        "cache_hits": 171,
+        "catalog_total": 209,
+        "details_fetched": 35,
+        "cache_hits": 174,
         "detail_errors": 0,
         "anime_count": 7,
         "possible_anime_count": 16
@@ -90,14 +90,14 @@
       "runtime_min": 120,
       "rating": "I",
       "language": "日語",
-      "subtitles": null,
+      "subtitles": "中英文字幕",
       "genres": [
         "動畫"
       ],
       "distributor": "mov, 識電影有限公司",
       "url": "https://hkmovie6.com/movie/acccf028-e372-43e6-a21e-4bc9d3b8cbcd",
       "poster_url": "https://storage.movie6.com/movie/2fb0f_euph_saishu_kv1_A3posterol_20261116_1__1797480832.jpg",
-      "short_note": "動畫 · 日語",
+      "short_note": "動畫 · 日語 · 字幕: 中英文字幕",
       "classification": "anime",
       "classification_reason": "Genre: 動畫 · Language: 日語",
       "status": "opening_soon",
@@ -111,8 +111,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
@@ -154,8 +154,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
@@ -173,17 +173,17 @@
       "title_zh": "最終樂章 吹響吧！上低音號 後篇",
       "title_en": "Sound! Euphonium, The Final Movie Part 2",
       "release_date": "2027-01-14",
-      "runtime_min": 127,
+      "runtime_min": 128,
       "rating": "I",
-      "language": "粵語,日語",
-      "subtitles": null,
+      "language": "日語",
+      "subtitles": "中英文字幕",
       "genres": [
         "動畫"
       ],
       "distributor": "mov, 識電影有限公司",
       "url": "https://hkmovie6.com/movie/03fe5434-bfdb-4ab4-a41c-1c3b653911da",
       "poster_url": "https://storage.movie6.com/movie/36ba5_euph_saishu2_kv1_b2posterol_1__1797481021.jpg",
-      "short_note": "動畫 · 粵語,日語",
+      "short_note": "動畫 · 日語 · 字幕: 中英文字幕",
       "classification": "anime",
       "classification_reason": "Genre: 動畫 · Language: 日語",
       "status": "opening_soon",
@@ -197,8 +197,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-18T06:06:13+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 6,
@@ -240,8 +240,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
@@ -278,43 +278,23 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "last_scheduled_date": "2026-12-29",
+      "last_scheduled_date": "2026-12-30",
       "observed_showtime_dates": [
-        "2026-12-23"
+        "2026-12-24"
       ],
-      "hk_cinema_count": 11,
-      "showtimes_next_3d": 13,
-      "avg_showtimes_per_day": 13.0,
-      "hkmovie_total_showcount": 93,
+      "hk_cinema_count": 19,
+      "showtimes_next_3d": 22,
+      "avg_showtimes_per_day": 22.0,
+      "hkmovie_total_showcount": 103,
       "showtimes": [
-        {
-          "cinema_id": "d18f2a50-b453-49a6-b306-978d0423e216",
-          "cinema": "英皇戲院（荃灣荃新天地）",
-          "district": 15,
-          "region": 2,
-          "versions": [
-            "粵語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-23T16:15:00+08:00",
-              "date": "2026-12-23",
-              "time": "16:15",
-              "house": "House 3",
-              "price_hkd": 95,
-              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=632285&cinemaId=57007&lang=zh_TW&utm_f=hkmovie6app"
-            }
-          ]
-        },
         {
           "cinema_id": "371d7001-8bbe-4877-8d32-cd294a749b23",
           "cinema": "英皇戲院 Plus+ (大圍圍方)",
@@ -326,52 +306,54 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T16:50:00+08:00",
-              "date": "2026-12-23",
-              "time": "16:50",
+              "start_time": "2026-12-24T14:30:00+08:00",
+              "date": "2026-12-24",
+              "time": "14:30",
               "house": "House 5",
               "price_hkd": 100,
-              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=632376&cinemaId=57006&lang=zh_TW&utm_f=hkmovie6app"
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=633934&cinemaId=57006&lang=zh_TW&utm_f=hkmovie6app"
             }
           ]
         },
         {
-          "cinema_id": "e73ab139-2857-4084-adea-8844056e8c06",
-          "cinema": "英皇戲院（將軍澳康城）",
-          "district": 12,
-          "region": 2,
+          "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
+          "cinema": "K11 Art House",
+          "district": 8,
+          "region": 1,
           "versions": [
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T16:50:00+08:00",
-              "date": "2026-12-23",
-              "time": "16:50",
-              "house": "House 5",
-              "price_hkd": 100,
-              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=632450&cinemaId=57008&lang=zh_TW&utm_f=hkmovie6app"
+              "start_time": "2026-12-24T10:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "10:00",
+              "house": "5院",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136223"
             }
           ]
         },
         {
-          "cinema_id": "316935ba-30cc-417b-a03a-c0974cc6025e",
-          "cinema": "英皇戲院（屯門新都商場）",
-          "district": 16,
-          "region": 2,
+          "cinema_id": "6b20e721-018d-41a2-b9b9-b2fc18d8d56b",
+          "cinema": "MCL AIRSIDE 戲院",
+          "district": 4,
+          "region": 1,
           "versions": [
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T16:45:00+08:00",
-              "date": "2026-12-23",
-              "time": "16:45",
-              "house": "House 1",
-              "price_hkd": 75,
-              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=632900&cinemaId=57010&lang=zh_TW&utm_f=hkmovie6app"
+              "start_time": "2026-12-24T10:05:00+08:00",
+              "date": "2026-12-24",
+              "time": "10:05",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=022&si=49478"
             }
           ]
         },
@@ -381,18 +363,40 @@
           "district": 13,
           "region": 2,
           "versions": [
+            "粵語",
             "I",
-            "2D",
-            "粵語"
+            "RealD",
+            "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T15:20:00+08:00",
-              "date": "2026-12-23",
-              "time": "15:20",
-              "house": "House 6",
-              "price_hkd": 110,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=014&si=118816"
+              "start_time": "2026-12-24T09:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:20",
+              "house": "RealD Cinema",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=014&si=118860"
+            }
+          ]
+        },
+        {
+          "cinema_id": "ec47af5d-18a8-41b9-9dd8-b0759d3a290c",
+          "cinema": "Festival Grand Cinema",
+          "district": 4,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:05:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:05",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=012&si=167722"
             }
           ]
         },
@@ -402,18 +406,39 @@
           "district": 12,
           "region": 2,
           "versions": [
+            "粵語",
             "I",
-            "2D",
-            "粵語"
+            "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T17:25:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:25",
+              "start_time": "2026-12-24T17:10:00+08:00",
+              "date": "2026-12-24",
+              "time": "17:10",
               "house": "House 5",
               "price_hkd": 100,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=009&si=190303"
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=009&si=190362"
+            }
+          ]
+        },
+        {
+          "cinema_id": "95ce3a36-54d9-4e36-b5e8-918a3b8988ac",
+          "cinema": "MCL 德福戲院",
+          "district": 5,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T17:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "17:00",
+              "house": "House 5",
+              "price_hkd": 100,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243067"
             }
           ]
         },
@@ -428,12 +453,12 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T14:45:00+08:00",
-              "date": "2026-12-23",
-              "time": "14:45",
+              "start_time": "2026-12-24T14:40:00+08:00",
+              "date": "2026-12-24",
+              "time": "14:40",
               "house": "House 3",
-              "price_hkd": 50,
-              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=633150&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
+              "price_hkd": 80,
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=632415&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
             }
           ]
         },
@@ -448,12 +473,54 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T14:35:00+08:00",
-              "date": "2026-12-23",
-              "time": "14:35",
+              "start_time": "2026-12-24T17:10:00+08:00",
+              "date": "2026-12-24",
+              "time": "17:10",
               "house": "House 3",
-              "price_hkd": 50,
-              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=632964&cinemaId=58002&lang=zh_TW&utm_f=hkmovie6app"
+              "price_hkd": 70,
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=632191&cinemaId=58002&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "b4498f2d-e64f-4d67-ab6c-e2f9e11fda80",
+          "cinema": "B+ cinema MOKO (旺角東)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T10:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "10:00",
+              "house": "1院",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/203765"
+            }
+          ]
+        },
+        {
+          "cinema_id": "c2980135-7e94-46be-8e12-c5eeb956aa86",
+          "cinema": "B+ cinema apm (觀塘)",
+          "district": 5,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 4",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205124"
             }
           ]
         },
@@ -463,18 +530,89 @@
           "district": 10,
           "region": 2,
           "versions": [
-            "I",
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T17:20:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:20",
-              "house": "House 1",
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204188"
+            },
+            {
+              "start_time": "2026-12-24T18:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "18:20",
+              "house": "House 4",
               "price_hkd": 85,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/203780"
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205071"
+            }
+          ]
+        },
+        {
+          "cinema_id": "d362d964-d9a0-4320-a30a-fb5cf8f25e1c",
+          "cinema": "百老匯戲院 - 嘉湖銀座",
+          "district": 17,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 2",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205267"
+            }
+          ]
+        },
+        {
+          "cinema_id": "08190020-0e08-4dd5-b44f-59bacfb0728c",
+          "cinema": "MY CINEMA YOHO MALL",
+          "district": 17,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T08:55:00+08:00",
+              "date": "2026-12-24",
+              "time": "08:55",
+              "house": "House 6",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204815"
+            }
+          ]
+        },
+        {
+          "cinema_id": "34d06818-aefc-4a3a-8ccf-598127705798",
+          "cinema": "MOViE MOViE Cityplaza (太古城)",
+          "district": 1,
+          "region": 0,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 1",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/203818"
             }
           ]
         },
@@ -484,26 +622,47 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T14:15:00+08:00",
-              "date": "2026-12-23",
-              "time": "14:15",
+              "start_time": "2026-12-24T11:55:00+08:00",
+              "date": "2026-12-24",
+              "time": "11:55",
               "house": "House 9",
-              "price_hkd": 110,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/204398"
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205236"
             },
             {
-              "start_time": "2026-12-23T17:35:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:35",
-              "house": "House 12",
+              "start_time": "2026-12-24T17:50:00+08:00",
+              "date": "2026-12-24",
+              "time": "17:50",
+              "house": "House 4",
               "price_hkd": 110,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/204415"
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205231"
+            }
+          ]
+        },
+        {
+          "cinema_id": "5c353b44-ce00-4bc2-a1ca-b970242f55cb",
+          "cinema": "GALA CINEMA (朗豪坊)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T12:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "12:20",
+              "house": "House 6",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204583"
             }
           ]
         },
@@ -518,33 +677,156 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T14:55:00+08:00",
-              "date": "2026-12-23",
-              "time": "14:55",
-              "house": "House 5 (Kid's theatre)",
+              "start_time": "2026-12-24T15:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "15:00",
+              "house": "House 2",
               "price_hkd": 55,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=632808&utm_f=hkmovie6app"
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=633304&utm_f=hkmovie6app"
             },
             {
-              "start_time": "2026-12-23T18:50:00+08:00",
-              "date": "2026-12-23",
-              "time": "18:50",
-              "house": "House 5 (Kid's theatre)",
+              "start_time": "2026-12-24T19:35:00+08:00",
+              "date": "2026-12-24",
+              "time": "19:35",
+              "house": "House 2",
               "price_hkd": 68,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=632813&utm_f=hkmovie6app"
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=633305&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "8dafa93b-477b-4c57-ae57-d6f101b17e00",
+          "cinema": "CGV Cinemas D2 Place",
+          "district": 6,
+          "region": 1,
+          "versions": [
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:20",
+              "house": "House 1 HSBC Film",
+              "price_hkd": 45,
+              "ticket_url": "https://cgv.com.hk/zh/show/113641"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
         "days_since_release": 13,
         "peak_avg_showtimes_per_day": 27.0,
-        "evidence": "11 cinemas · 13 showtimes/day, peak 27",
+        "evidence": "19 cinemas · 22 showtimes/day, peak 27",
+        "history_note": "7 days tracked"
+      }
+    },
+    {
+      "id": "hkmovie:8dcd8611-1105-4164-a7f8-8cede6fa2e46",
+      "uuid": "8dcd8611-1105-4164-a7f8-8cede6fa2e46",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "愛美麗的奇幻世界",
+      "title_en": "Little Amélie",
+      "release_date": "2026-12-03",
+      "runtime_min": 77,
+      "rating": "I",
+      "language": "法語,(中英文字幕)",
+      "subtitles": "中文,英文",
+      "genres": [
+        "劇情",
+        "動畫"
+      ],
+      "distributor": "安樂影片有限公司",
+      "url": "https://hkmovie6.com/movie/8dcd8611-1105-4164-a7f8-8cede6fa2e46",
+      "poster_url": "https://storage.movie6.com/movie/359a4___Poster_1793613054.jpg",
+      "short_note": "劇情 / 動畫 · 法語,(中英文字幕) · 字幕: 中文,英文",
+      "classification": "anime",
+      "classification_reason": "Genre: 動畫 · Language: 日語",
+      "status": "now_showing",
+      "special_flags": [],
+      "scheduled_dates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "last_scheduled_date": "2026-12-26",
+      "observed_showtime_dates": [
+        "2026-12-24"
+      ],
+      "hk_cinema_count": 2,
+      "showtimes_next_3d": 3,
+      "avg_showtimes_per_day": 3.0,
+      "hkmovie_total_showcount": 6,
+      "showtimes": [
+        {
+          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
+          "cinema": "百老匯電影中心",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "I",
+            "日語",
+            "法語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T13:40:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:40",
+              "house": "House 4",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204804"
+            },
+            {
+              "start_time": "2026-12-24T19:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "19:00",
+              "house": "House 2",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204796"
+            }
+          ]
+        },
+        {
+          "cinema_id": "34d06818-aefc-4a3a-8ccf-598127705798",
+          "cinema": "MOViE MOViE Cityplaza (太古城)",
+          "district": 1,
+          "region": 0,
+          "versions": [
+            "I",
+            "日語",
+            "法語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204973"
+            }
+          ]
+        }
+      ],
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
+      "thinning": {
+        "is_thinning": true,
+        "days_tracked": 7,
+        "days_since_release": 20,
+        "peak_avg_showtimes_per_day": 5.0,
+        "evidence": "2 cinemas · 3 showtimes/day, peak 5",
         "history_note": "7 days tracked"
       }
     },
@@ -595,9 +877,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "特別場",
             "I",
             "2D",
+            "特別場",
             "日語"
           ],
           "shows": [
@@ -613,88 +895,14 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 7,
         "days_since_release": 139,
         "peak_avg_showtimes_per_day": 1.0,
         "evidence": "1 cinema · 1 showtimes/day, peak 1",
-        "history_note": "7 days tracked"
-      }
-    },
-    {
-      "id": "hkmovie:8dcd8611-1105-4164-a7f8-8cede6fa2e46",
-      "uuid": "8dcd8611-1105-4164-a7f8-8cede6fa2e46",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "愛美麗的奇幻世界",
-      "title_en": "Little Amélie",
-      "release_date": "2026-12-03",
-      "runtime_min": 77,
-      "rating": "I",
-      "language": "法語,(中英文字幕)",
-      "subtitles": "中文,英文",
-      "genres": [
-        "劇情",
-        "動畫"
-      ],
-      "distributor": "安樂影片有限公司",
-      "url": "https://hkmovie6.com/movie/8dcd8611-1105-4164-a7f8-8cede6fa2e46",
-      "poster_url": "https://storage.movie6.com/movie/359a4___Poster_1793613054.jpg",
-      "short_note": "劇情 / 動畫 · 法語,(中英文字幕) · 字幕: 中文,英文",
-      "classification": "anime",
-      "classification_reason": "Genre: 動畫 · Language: 日語",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26"
-      ],
-      "last_scheduled_date": "2026-12-26",
-      "observed_showtime_dates": [
-        "2026-12-23"
-      ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 1,
-      "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 7,
-      "showtimes": [
-        {
-          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
-          "cinema": "百老匯電影中心",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "日語",
-            "I",
-            "法語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-23T19:45:00+08:00",
-              "date": "2026-12-23",
-              "time": "19:45",
-              "house": "House 1",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/204535"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
-      "thinning": {
-        "is_thinning": true,
-        "days_tracked": 7,
-        "days_since_release": 20,
-        "peak_avg_showtimes_per_day": 5.0,
-        "evidence": "1 cinema · 1 showtimes/day, peak 5",
         "history_note": "7 days tracked"
       }
     },
@@ -760,13 +968,121 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
         "days_since_release": -2,
         "peak_avg_showtimes_per_day": 1.0,
+        "evidence": null,
+        "history_note": "Not released yet"
+      }
+    },
+    {
+      "id": "hkmovie:23b8700d-bdeb-47d4-aaab-06560177bc03",
+      "uuid": "23b8700d-bdeb-47d4-aaab-06560177bc03",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "不散 (At the Cinema)",
+      "title_en": "Goodbye, Dragon Inn (At the Cinema)",
+      "release_date": "2026-12-31",
+      "runtime_min": 82,
+      "rating": null,
+      "language": "普通話,閩南語,日語",
+      "subtitles": "中文,英文",
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/23b8700d-bdeb-47d4-aaab-06560177bc03",
+      "poster_url": "https://storage.movie6.com/movie/goodbyedragoninnatthecinema_1798024295.jpg",
+      "short_note": "普通話,閩南語,日語 · 字幕: 中文,英文",
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "opening_soon",
+      "special_flags": [],
+      "scheduled_dates": [
+        "2026-12-31"
+      ],
+      "last_scheduled_date": "2026-12-31",
+      "observed_showtime_dates": [
+        "2026-12-31"
+      ],
+      "hk_cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 4,
+      "showtimes": [
+        {
+          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
+          "cinema": "百老匯電影中心",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "國語",
+            "日語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-31T22:30:00+08:00",
+              "date": "2026-12-31",
+              "time": "22:30",
+              "house": "House 4",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206137"
+            }
+          ]
+        }
+      ],
+      "first_seen": "2026-12-23T21:50:28+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
+      "thinning": {
+        "is_thinning": false,
+        "days_tracked": 1,
+        "days_since_release": -8,
+        "peak_avg_showtimes_per_day": null,
+        "evidence": null,
+        "history_note": "Not released yet"
+      }
+    },
+    {
+      "id": "hkmovie:6da0e6bb-f9b1-4d7a-99ba-70ec5f5f2952",
+      "uuid": "6da0e6bb-f9b1-4d7a-99ba-70ec5f5f2952",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "電影百寶盒 (At the Cinema)",
+      "title_en": "Labyrinth of Cinema (At the Cinema)",
+      "release_date": "2027-01-08",
+      "runtime_min": 179,
+      "rating": null,
+      "language": "日語",
+      "subtitles": "中文,英文",
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/6da0e6bb-f9b1-4d7a-99ba-70ec5f5f2952",
+      "poster_url": "https://storage.movie6.com/movie/labyrinthofcinemaatthecinema_1798024298.jpg",
+      "short_note": "日語 · 字幕: 中文,英文",
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "opening_soon",
+      "special_flags": [],
+      "scheduled_dates": [],
+      "last_scheduled_date": null,
+      "observed_showtime_dates": [],
+      "hk_cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 3,
+      "showtimes": [],
+      "first_seen": "2026-12-23T21:50:28+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
+      "thinning": {
+        "is_thinning": false,
+        "days_tracked": 1,
+        "days_since_release": -16,
+        "peak_avg_showtimes_per_day": null,
         "evidence": null,
         "history_note": "Not released yet"
       }
@@ -800,117 +1116,16 @@
       "hk_cinema_count": 0,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
-      "hkmovie_total_showcount": 1,
+      "hkmovie_total_showcount": 2,
       "showtimes": [],
       "first_seen": "2026-12-19T20:09:20+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 5,
         "days_since_release": -23,
         "peak_avg_showtimes_per_day": 0.0,
-        "evidence": null,
-        "history_note": "Not released yet"
-      }
-    },
-    {
-      "id": "hkmovie:1626a28f-6c52-42c6-8d19-4abff6188d87",
-      "uuid": "1626a28f-6c52-42c6-8d19-4abff6188d87",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "突緣其來",
-      "title_en": "All of a Sudden",
-      "release_date": "2027-01-21",
-      "runtime_min": 197,
-      "rating": "IIA",
-      "language": null,
-      "subtitles": null,
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/1626a28f-6c52-42c6-8d19-4abff6188d87",
-      "poster_url": "https://storage.movie6.com/movie/1df83_programPG_7848d6fa-1beb-4a48-be17-55832f4d94fc_1796822552.jpg",
-      "short_note": null,
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "opening_soon",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02",
-        "2027-01-03"
-      ],
-      "last_scheduled_date": "2027-01-03",
-      "observed_showtime_dates": [
-        "2026-12-25"
-      ],
-      "hk_cinema_count": 2,
-      "showtimes_next_3d": 2,
-      "avg_showtimes_per_day": 2.0,
-      "hkmovie_total_showcount": 12,
-      "showtimes": [
-        {
-          "cinema_id": "bd3eba6c-14f3-4f0d-be4f-360bd8e6ddab",
-          "cinema": "PALACE ifc",
-          "district": 0,
-          "region": 0,
-          "versions": [
-            "日語",
-            "法語",
-            "IIA",
-            "英語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-25T13:00:00+08:00",
-              "date": "2026-12-25",
-              "time": "13:00",
-              "house": "House 4",
-              "price_hkd": 190,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/204442"
-            }
-          ]
-        },
-        {
-          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
-          "cinema": "百老匯電影中心",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "日語",
-            "法語",
-            "IIA",
-            "英語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-25T13:00:00+08:00",
-              "date": "2026-12-25",
-              "time": "13:00",
-              "house": "House 1",
-              "price_hkd": 160,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/200279"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
-      "thinning": {
-        "is_thinning": false,
-        "days_tracked": 7,
-        "days_since_release": -29,
-        "peak_avg_showtimes_per_day": 2.0,
         "evidence": null,
         "history_note": "Not released yet"
       }
@@ -947,8 +1162,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
@@ -982,7 +1197,6 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
@@ -993,13 +1207,34 @@
       ],
       "last_scheduled_date": "2026-12-30",
       "observed_showtime_dates": [
-        "2026-12-23"
+        "2026-12-24"
       ],
-      "hk_cinema_count": 11,
-      "showtimes_next_3d": 13,
-      "avg_showtimes_per_day": 13.0,
+      "hk_cinema_count": 16,
+      "showtimes_next_3d": 26,
+      "avg_showtimes_per_day": 26.0,
       "hkmovie_total_showcount": 129,
       "showtimes": [
+        {
+          "cinema_id": "ec47af5d-18a8-41b9-9dd8-b0759d3a290c",
+          "cinema": "Festival Grand Cinema",
+          "district": 4,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T11:30:00+08:00",
+              "date": "2026-12-24",
+              "time": "11:30",
+              "house": "House 2",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=012&si=167720"
+            }
+          ]
+        },
         {
           "cinema_id": "7ef4dcd9-f900-4335-ab7c-e15f60beaddb",
           "cinema": "影藝戲院 (Megabox)",
@@ -1011,20 +1246,20 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T15:40:00+08:00",
-              "date": "2026-12-23",
-              "time": "15:40",
-              "house": "VIP House",
+              "start_time": "2026-12-24T14:05:00+08:00",
+              "date": "2026-12-24",
+              "time": "14:05",
+              "house": "5院",
               "price_hkd": 50,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/113060"
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/113833"
             },
             {
-              "start_time": "2026-12-23T19:40:00+08:00",
-              "date": "2026-12-23",
-              "time": "19:40",
-              "house": "VIP House",
+              "start_time": "2026-12-24T20:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "20:00",
+              "house": "5院",
               "price_hkd": 50,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/113062"
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/113836"
             }
           ]
         },
@@ -1039,52 +1274,95 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T17:10:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:10",
-              "house": "4院",
-              "price_hkd": 70,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/113167"
-            }
-          ]
-        },
-        {
-          "cinema_id": "f2ecf4e8-c3dc-49f3-a61c-a76a7d0f5f58",
-          "cinema": "影藝戲院(青衣城)",
-          "district": 10,
-          "region": 2,
-          "versions": [
-            "粵語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-23T17:10:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:10",
-              "house": "4院",
-              "price_hkd": 80,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/112920"
-            }
-          ]
-        },
-        {
-          "cinema_id": "fed25674-fb1c-4791-83cd-24b6d896d327",
-          "cinema": "嘉禾大埔",
-          "district": 14,
-          "region": 2,
-          "versions": [
-            "粵語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-23T17:05:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:05",
-              "house": "4院",
+              "start_time": "2026-12-24T13:40:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:40",
+              "house": "1院",
               "price_hkd": 50,
-              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=633079&cinemaId=58003&lang=zh_TW&utm_f=hkmovie6app"
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/113790"
+            }
+          ]
+        },
+        {
+          "cinema_id": "4324b79e-b551-4342-a81f-3f7f630f76c7",
+          "cinema": "the sky (奧海城)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T12:30:00+08:00",
+              "date": "2026-12-24",
+              "time": "12:30",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=632414&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "f014532e-2605-4bd3-8054-b288ba458518",
+          "cinema": "MOViE MOViE Pacific Place (金鐘)",
+          "district": 3,
+          "region": 0,
+          "versions": [
+            "I",
+            "英語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T16:55:00+08:00",
+              "date": "2026-12-24",
+              "time": "16:55",
+              "house": "House 4",
+              "price_hkd": 130,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205598"
+            }
+          ]
+        },
+        {
+          "cinema_id": "b4498f2d-e64f-4d67-ab6c-e2f9e11fda80",
+          "cinema": "B+ cinema MOKO (旺角東)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "I",
+            "英語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T14:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "14:20",
+              "house": "3院",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204976"
+            }
+          ]
+        },
+        {
+          "cinema_id": "bd3eba6c-14f3-4f0d-be4f-360bd8e6ddab",
+          "cinema": "PALACE ifc",
+          "district": 0,
+          "region": 0,
+          "versions": [
+            "I",
+            "英語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T13:50:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:50",
+              "house": "House 1",
+              "price_hkd": 130,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205366"
             }
           ]
         },
@@ -1094,18 +1372,26 @@
           "district": 5,
           "region": 1,
           "versions": [
-            "I",
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T15:30:00+08:00",
-              "date": "2026-12-23",
-              "time": "15:30",
-              "house": "House 1",
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/203915"
+            },
+            {
+              "start_time": "2026-12-24T14:10:00+08:00",
+              "date": "2026-12-24",
+              "time": "14:10",
+              "house": "House 5",
               "price_hkd": 90,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/203567"
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205132"
             }
           ]
         },
@@ -1115,18 +1401,47 @@
           "district": 10,
           "region": 2,
           "versions": [
-            "I",
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T14:10:00+08:00",
-              "date": "2026-12-23",
-              "time": "14:10",
+              "start_time": "2026-12-24T13:30:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:30",
               "house": "House 4",
               "price_hkd": 85,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/203791"
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205069"
+            }
+          ]
+        },
+        {
+          "cinema_id": "08190020-0e08-4dd5-b44f-59bacfb0728c",
+          "cinema": "MY CINEMA YOHO MALL",
+          "district": 17,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 8",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/203933"
+            },
+            {
+              "start_time": "2026-12-24T13:45:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:45",
+              "house": "House 7",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/204823"
             }
           ]
         },
@@ -1142,12 +1457,49 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T14:45:00+08:00",
-              "date": "2026-12-23",
-              "time": "14:45",
+              "start_time": "2026-12-24T09:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:00",
+              "house": "House 5",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/203830"
+            },
+            {
+              "start_time": "2026-12-24T13:15:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:15",
               "house": "House 4",
               "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/203666"
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205010"
+            },
+            {
+              "start_time": "2026-12-24T19:15:00+08:00",
+              "date": "2026-12-24",
+              "time": "19:15",
+              "house": "House 2",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205006"
+            }
+          ]
+        },
+        {
+          "cinema_id": "34d06818-aefc-4a3a-8ccf-598127705798",
+          "cinema": "MOViE MOViE Cityplaza (太古城)",
+          "district": 1,
+          "region": 0,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T17:10:00+08:00",
+              "date": "2026-12-24",
+              "time": "17:10",
+              "house": "House 2",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205005"
             }
           ]
         },
@@ -1163,12 +1515,57 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T15:30:00+08:00",
-              "date": "2026-12-23",
-              "time": "15:30",
+              "start_time": "2026-12-24T09:50:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:50",
+              "house": "House 9",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205235"
+            },
+            {
+              "start_time": "2026-12-24T13:00:00+08:00",
+              "date": "2026-12-24",
+              "time": "13:00",
+              "house": "House 4",
+              "price_hkd": 110,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205229"
+            },
+            {
+              "start_time": "2026-12-24T15:50:00+08:00",
+              "date": "2026-12-24",
+              "time": "15:50",
               "house": "House 12",
               "price_hkd": 110,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/204414"
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205254"
+            },
+            {
+              "start_time": "2026-12-24T19:40:00+08:00",
+              "date": "2026-12-24",
+              "time": "19:40",
+              "house": "House 10",
+              "price_hkd": 110,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205245"
+            }
+          ]
+        },
+        {
+          "cinema_id": "5c353b44-ce00-4bc2-a1ca-b970242f55cb",
+          "cinema": "GALA CINEMA (朗豪坊)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T12:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "12:20",
+              "house": "House 4",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/205113"
             }
           ]
         },
@@ -1183,12 +1580,20 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T17:10:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:10",
+              "start_time": "2026-12-24T11:50:00+08:00",
+              "date": "2026-12-24",
+              "time": "11:50",
               "house": "House 1",
+              "price_hkd": 50,
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55001&scheduleId=633192&utm_f=hkmovie6app"
+            },
+            {
+              "start_time": "2026-12-24T17:10:00+08:00",
+              "date": "2026-12-24",
+              "time": "17:10",
+              "house": "House 2",
               "price_hkd": 58,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55001&scheduleId=631203&utm_f=hkmovie6app"
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55001&scheduleId=633203&utm_f=hkmovie6app"
             }
           ]
         },
@@ -1203,20 +1608,12 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T16:45:00+08:00",
-              "date": "2026-12-23",
-              "time": "16:45",
-              "house": "House 5 (Kid's theatre)",
+              "start_time": "2026-12-24T12:55:00+08:00",
+              "date": "2026-12-24",
+              "time": "12:55",
+              "house": "House 2",
               "price_hkd": 55,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=632810&utm_f=hkmovie6app"
-            },
-            {
-              "start_time": "2026-12-23T21:20:00+08:00",
-              "date": "2026-12-23",
-              "time": "21:20",
-              "house": "House 3",
-              "price_hkd": 68,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=632817&utm_f=hkmovie6app"
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=633303&utm_f=hkmovie6app"
             }
           ]
         },
@@ -1226,31 +1623,31 @@
           "district": 4,
           "region": 1,
           "versions": [
-            "I",
             "粵語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T16:30:00+08:00",
-              "date": "2026-12-23",
-              "time": "16:30",
+              "start_time": "2026-12-24T14:05:00+08:00",
+              "date": "2026-12-24",
+              "time": "14:05",
               "house": "House 1",
               "price_hkd": 80,
-              "ticket_url": "https://www.swtheater.com/utsvInternet/Sunbeam/performance?event=279&perfId=10378&lang=zh"
+              "ticket_url": "https://www.swtheater.com/utsvInternet/Sunbeam/performance?event=279&perfId=10393&lang=zh"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
-        "is_thinning": true,
+        "is_thinning": false,
         "days_tracked": 7,
         "days_since_release": 25,
         "peak_avg_showtimes_per_day": 31.0,
-        "evidence": "11 cinemas · 13 showtimes/day, peak 31",
+        "evidence": "16 cinemas · 26 showtimes/day, peak 31",
         "history_note": "7 days tracked"
       }
     },
@@ -1276,52 +1673,75 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "last_scheduled_date": "2026-12-27",
+      "last_scheduled_date": "2026-12-30",
       "observed_showtime_dates": [
-        "2026-12-23"
+        "2026-12-24"
       ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 1,
-      "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 9,
+      "hk_cinema_count": 2,
+      "showtimes_next_3d": 2,
+      "avg_showtimes_per_day": 2.0,
+      "hkmovie_total_showcount": 14,
       "showtimes": [
+        {
+          "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
+          "cinema": "K11 Art House",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "IIA",
+            "2D",
+            "日語"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-24T16:20:00+08:00",
+              "date": "2026-12-24",
+              "time": "16:20",
+              "house": "White Box/4院",
+              "price_hkd": 110,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136221"
+            }
+          ]
+        },
         {
           "cinema_id": "95ce3a36-54d9-4e36-b5e8-918a3b8988ac",
           "cinema": "MCL 德福戲院",
           "district": 5,
           "region": 1,
           "versions": [
-            "日語",
+            "IIA",
             "2D",
-            "IIA"
+            "日語"
           ],
           "shows": [
             {
-              "start_time": "2026-12-23T17:20:00+08:00",
-              "date": "2026-12-23",
-              "time": "17:20",
+              "start_time": "2026-12-24T09:10:00+08:00",
+              "date": "2026-12-24",
+              "time": "09:10",
               "house": "House 6",
-              "price_hkd": 100,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243008"
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243073"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 7,
         "days_since_release": 29,
         "peak_avg_showtimes_per_day": 3.0,
-        "evidence": "1 cinema · 1 showtimes/day, peak 3",
+        "evidence": "2 cinemas · 2 showtimes/day, peak 3",
         "history_note": "7 days tracked"
       }
     },
@@ -1350,16 +1770,19 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ],
-      "last_scheduled_date": "2026-12-27",
+      "last_scheduled_date": "2026-12-30",
       "observed_showtime_dates": [
         "2026-12-24"
       ],
       "hk_cinema_count": 1,
       "showtimes_next_3d": 1,
       "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 11,
+      "hkmovie_total_showcount": 14,
       "showtimes": [
         {
           "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
@@ -1367,9 +1790,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "I",
-            "2D"
+            "2D",
+            "日語"
           ],
           "shows": [
             {
@@ -1384,8 +1807,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 7,
@@ -1434,11 +1857,11 @@
           "district": 8,
           "region": 1,
           "versions": [
+            "粵語",
+            "2D",
             "國語",
             "IIA",
-            "日語",
-            "2D",
-            "粵語"
+            "日語"
           ],
           "shows": [
             {
@@ -1453,8 +1876,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 7,
@@ -1503,9 +1926,9 @@
           "district": 0,
           "region": 0,
           "versions": [
-            "日語",
             "I",
-            "2D"
+            "2D",
+            "日語"
           ],
           "shows": [
             {
@@ -1520,8 +1943,8 @@
         }
       ],
       "first_seen": "2026-12-21T23:23:21+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 3,
@@ -1586,81 +2009,14 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 7,
         "days_since_release": 24,
         "peak_avg_showtimes_per_day": 0.0,
         "evidence": "1 cinema · 0 showtimes/day, peak 0",
-        "history_note": "7 days tracked"
-      }
-    },
-    {
-      "id": "hkmovie:b5dd5946-9e44-4ccc-8675-b408d574ef43",
-      "uuid": "b5dd5946-9e44-4ccc-8675-b408d574ef43",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "無邪之境(AC)",
-      "title_en": "Evil Does Not Exist(AC)",
-      "release_date": "2024-03-09",
-      "runtime_min": 106,
-      "rating": "IIA",
-      "language": "日語",
-      "subtitles": "中文、英文字幕",
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/b5dd5946-9e44-4ccc-8675-b408d574ef43",
-      "poster_url": "https://storage.movie6.com/movie/EvilDoesNotExistAC_1708745102.png",
-      "short_note": "日語 · 字幕: 中文、英文字幕",
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2026-12-23"
-      ],
-      "last_scheduled_date": "2026-12-23",
-      "observed_showtime_dates": [
-        "2026-12-23"
-      ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 1,
-      "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 1,
-      "showtimes": [
-        {
-          "cinema_id": "15d1fa6f-70ab-4c1a-b223-b4ed24a34f60",
-          "cinema": "PREMIERE ELEMENTS",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "日語",
-            "IIA",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-23T19:30:00+08:00",
-              "date": "2026-12-23",
-              "time": "19:30",
-              "house": "House 9",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/194759"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
-      "thinning": {
-        "is_thinning": true,
-        "days_tracked": 7,
-        "days_since_release": 1019,
-        "peak_avg_showtimes_per_day": 1.0,
-        "evidence": "1 cinema · 1 showtimes/day, peak 1",
         "history_note": "7 days tracked"
       }
     },
@@ -1703,8 +2059,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "III",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1720,8 +2076,8 @@
         }
       ],
       "first_seen": "2026-12-22T22:01:46+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 2,
@@ -1770,8 +2126,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "IIB",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1787,8 +2143,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
@@ -1840,8 +2196,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "IIA",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1857,8 +2213,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 7,
@@ -1898,8 +2254,8 @@
       "hkmovie_total_showcount": 2,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": true,
         "days_tracked": 7,
@@ -1939,8 +2295,8 @@
       "hkmovie_total_showcount": 3,
       "showtimes": [],
       "first_seen": "2026-12-22T22:01:46+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00",
       "thinning": {
         "is_thinning": false,
         "days_tracked": 2,
@@ -1981,40 +2337,8 @@
       "url": "https://shows.cityline.com/tc/2026/westlife25worldtour.html",
       "image_url": "https://shows.cityline.com/images/2026/202607151041471.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
-    },
-    {
-      "id": "cityline:32124",
-      "source": "cityline",
-      "source_label": "Cityline",
-      "title": "2026 鄭晟河 x 金永所 香港演奏會",
-      "title_en": "Sungha Jung x Youngso Kim 2026 Live In Hong Kong",
-      "artist": "Sungha Jung",
-      "venue": "青年廣場",
-      "event_dates": [
-        "2026-12-23T19:30:00+08:00"
-      ],
-      "event_date_display": "2026-12-23",
-      "prices_raw": null,
-      "sale_windows": {
-        "public_sale_at": "2026-09-15T11:00:00+08:00",
-        "public_sale_raw": "公開發售",
-        "presale_at": null,
-        "presale_raw": null,
-        "ballot_at": null,
-        "ballot_raw": null,
-        "sale_end_at": "2026-12-23T19:30:00+08:00"
-      },
-      "next_sale_at": "2026-09-15T11:00:00+08:00",
-      "sale_status": "On sale",
-      "sale_status_raw": "公開發售",
-      "category": "Concert",
-      "url": "https://shows.cityline.com/tc/2026/sunghayoungsohk.html",
-      "image_url": "https://shows.cityline.com/images/2026/202608261059254.jpg?format=auto&width=300",
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:33068",
@@ -2045,8 +2369,8 @@
       "url": "https://shows.cityline.com/tc/2027/youngksoloinhk.html",
       "image_url": "https://shows.cityline.com/images/2026/202610081647027.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:32546",
@@ -2077,8 +2401,8 @@
       "url": "https://shows.cityline.com/tc/2027/roykimlivetourinhongkong.html",
       "image_url": "https://shows.cityline.com/images/2026/202610061127650.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:33620",
@@ -2109,8 +2433,8 @@
       "url": "https://shows.cityline.com/tc/2027/hoteiworldtourgos.html",
       "image_url": "https://shows.cityline.com/images/2026/202610211200472.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:33880",
@@ -2141,78 +2465,8 @@
       "url": "https://shows.cityline.com/tc/2027/gdisturbedos.html",
       "image_url": "https://shows.cityline.com/images/2026/202610281042995.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
-    },
-    {
-      "id": "cityline:34604",
-      "source": "cityline",
-      "source_label": "Cityline",
-      "title": "香港音樂劇節2027 -《紅蓮》音樂劇：故事音樂會",
-      "title_en": "Hong Kong MusicalCon 2027 - Hongryeon the musical, a story concert",
-      "artist": "Hong Kong MusicalCon 2027",
-      "venue": null,
-      "event_dates": [
-        "2027-01-16T15:00:00+08:00",
-        "2027-01-16T19:30:00+08:00",
-        "2027-01-17T13:00:00+08:00",
-        "2027-01-17T17:30:00+08:00"
-      ],
-      "event_date_display": "2027-01-16 – 2027-01-17",
-      "prices_raw": null,
-      "sale_windows": {
-        "public_sale_at": "2026-11-18T15:00:00+08:00",
-        "public_sale_raw": "公開發售",
-        "presale_at": null,
-        "presale_raw": null,
-        "ballot_at": null,
-        "ballot_raw": null,
-        "sale_end_at": "2027-01-17T13:00:00+08:00"
-      },
-      "next_sale_at": "2026-11-18T15:00:00+08:00",
-      "sale_status": "On sale",
-      "sale_status_raw": "公開發售",
-      "category": "Concert",
-      "url": "https://shows.cityline.com/tc/2027/hongryeon.html",
-      "image_url": "https://shows.cityline.com/images/2026/202611171514742.jpg?format=auto&width=300",
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
-    },
-    {
-      "id": "cityline:34605",
-      "source": "cityline",
-      "source_label": "Cityline",
-      "title": "香港音樂劇節2027 -《人鬼情未了》音樂劇",
-      "title_en": "Hong Kong MusicalCon 2027 -  Ghost The Musical",
-      "artist": "Hong Kong MusicalCon 2027",
-      "venue": null,
-      "event_dates": [
-        "2027-02-27T15:00:00+08:00",
-        "2027-02-27T19:30:00+08:00",
-        "2027-02-28T13:00:00+08:00",
-        "2027-02-28T17:30:00+08:00"
-      ],
-      "event_date_display": "2027-02-27 – 2027-02-28",
-      "prices_raw": null,
-      "sale_windows": {
-        "public_sale_at": "2026-11-18T15:00:00+08:00",
-        "public_sale_raw": "公開發售",
-        "presale_at": null,
-        "presale_raw": null,
-        "ballot_at": null,
-        "ballot_raw": null,
-        "sale_end_at": "2027-02-28T17:30:00+08:00"
-      },
-      "next_sale_at": "2026-11-18T15:00:00+08:00",
-      "sale_status": "On sale",
-      "sale_status_raw": "公開發售",
-      "category": "Concert",
-      "url": "https://shows.cityline.com/tc/2027/ghostthemusical.html",
-      "image_url": "https://shows.cityline.com/images/2026/202611171534559.png?format=auto&width=300",
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34586",
@@ -2246,8 +2500,8 @@
       "url": "https://shows.cityline.com/tc/2027/blackmarypoppins.html",
       "image_url": "https://shows.cityline.com/images/2026/202611171511716.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34584",
@@ -2281,8 +2535,8 @@
       "url": "https://shows.cityline.com/tc/2027/sonataofflame.html",
       "image_url": "https://shows.cityline.com/images/2026/202611171507509.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34585",
@@ -2318,8 +2572,8 @@
       "url": "https://shows.cityline.com/tc/2027/firstdatemusical.html",
       "image_url": "https://shows.cityline.com/images/2026/202611171551006.png?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34788",
@@ -2350,8 +2604,8 @@
       "url": "https://shows.cityline.com/tc/2027/nexzgssaucin.html",
       "image_url": "https://shows.cityline.com/images/2026/202612021105807.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34884",
@@ -2382,8 +2636,8 @@
       "url": "https://cultural.cityline.com/tc/2027/stepsonstrings.html",
       "image_url": "https://shows.cityline.com/images/2026/202611271549576.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34988",
@@ -2412,8 +2666,8 @@
       "url": "https://shows.cityline.com/tc/2027/journeyintodreaming.html",
       "image_url": "https://shows.cityline.com/images/2026/202611240956177.jpeg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34787",
@@ -2445,8 +2699,8 @@
       "url": "https://cultural.cityline.com/tc/2027/melodyformeals.html",
       "image_url": "https://shows.cityline.com/images/2026/202612041135357.jpeg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34887",
@@ -2475,8 +2729,8 @@
       "url": "https://shows.cityline.com/tc/2027/kyuhyuncontinue.html",
       "image_url": "https://shows.cityline.com/images/2026/202612031550061.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35041",
@@ -2507,8 +2761,8 @@
       "url": "https://cultural.cityline.com/tc/2027/givemeabrick.html",
       "image_url": "https://shows.cityline.com/images/2026/202612071253709.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34786",
@@ -2540,8 +2794,8 @@
       "url": "https://shows.cityline.com/tc/2027/dearcosmospeople.html",
       "image_url": "https://shows.cityline.com/images/2026/202612011506769.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34989",
@@ -2573,8 +2827,8 @@
       "url": "https://shows.cityline.com/tc/2027/charityconcert.html",
       "image_url": "https://shows.cityline.com/images/2026/202611271449645.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35300",
@@ -2605,8 +2859,8 @@
       "url": "https://shows.cityline.com/tc/2027/leelungkeiconcert.html",
       "image_url": "https://shows.cityline.com/images/2026/202612161056991.jpg?format=auto&width=300",
       "first_seen": "2026-12-21T13:41:37+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35251",
@@ -2637,8 +2891,8 @@
       "url": "https://shows.cityline.com/tc/2027/themagicofmusicals.html",
       "image_url": "https://shows.cityline.com/images/2026/202612171038963.jpg?format=auto&width=300",
       "first_seen": "2026-12-21T23:23:21+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35352",
@@ -2671,8 +2925,8 @@
       "url": "https://shows.cityline.com/tc/2027/desktodestination27.html",
       "image_url": "https://shows.cityline.com/images/2026/202612171038382.jpg?format=auto&width=300",
       "first_seen": "2026-12-21T23:23:21+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35302",
@@ -2705,8 +2959,8 @@
       "url": "https://shows.cityline.com/tc/2027/breakawaybabyswwws.html",
       "image_url": "https://shows.cityline.com/images/2026/202612191152723.jpg?format=auto&width=300",
       "first_seen": "2026-12-21T23:23:21+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35250",
@@ -2738,8 +2992,78 @@
       "url": "https://shows.cityline.com/tc/2027/cabaretnightsmusical.html",
       "image_url": "https://shows.cityline.com/images/2026/202612191145294.jpg?format=auto&width=300",
       "first_seen": "2026-12-21T23:23:21+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
+    },
+    {
+      "id": "cityline:34605",
+      "source": "cityline",
+      "source_label": "Cityline",
+      "title": "香港音樂劇節2027 -《人鬼情未了》音樂劇",
+      "title_en": "Hong Kong MusicalCon 2027 -  Ghost The Musical",
+      "artist": "Hong Kong MusicalCon 2027",
+      "venue": null,
+      "event_dates": [
+        "2027-02-27T15:00:00+08:00",
+        "2027-02-27T19:30:00+08:00",
+        "2027-02-28T13:00:00+08:00",
+        "2027-02-28T17:30:00+08:00"
+      ],
+      "event_date_display": "2027-02-27 – 2027-02-28",
+      "prices_raw": null,
+      "sale_windows": {
+        "public_sale_at": "2026-12-21T15:57:00+08:00",
+        "public_sale_raw": "公開發售",
+        "presale_at": null,
+        "presale_raw": null,
+        "ballot_at": null,
+        "ballot_raw": null,
+        "sale_end_at": "2027-02-28T17:30:00+08:00"
+      },
+      "next_sale_at": "2026-12-21T15:57:00+08:00",
+      "sale_status": "On sale",
+      "sale_status_raw": "公開發售",
+      "category": "Concert",
+      "url": "https://shows.cityline.com/tc/2027/ghostthemusical.html",
+      "image_url": "https://shows.cityline.com/images/2026/202611171534559.png?format=auto&width=300",
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
+    },
+    {
+      "id": "cityline:34604",
+      "source": "cityline",
+      "source_label": "Cityline",
+      "title": "香港音樂劇節2027 -《紅蓮》音樂劇：故事音樂會",
+      "title_en": "Hong Kong MusicalCon 2027 - Hongryeon the musical, a story concert",
+      "artist": "Hong Kong MusicalCon 2027",
+      "venue": null,
+      "event_dates": [
+        "2027-01-16T15:00:00+08:00",
+        "2027-01-16T19:30:00+08:00",
+        "2027-01-17T13:00:00+08:00",
+        "2027-01-17T17:30:00+08:00"
+      ],
+      "event_date_display": "2027-01-16 – 2027-01-17",
+      "prices_raw": null,
+      "sale_windows": {
+        "public_sale_at": "2026-12-21T15:58:00+08:00",
+        "public_sale_raw": "公開發售",
+        "presale_at": null,
+        "presale_raw": null,
+        "ballot_at": null,
+        "ballot_raw": null,
+        "sale_end_at": "2027-01-17T13:00:00+08:00"
+      },
+      "next_sale_at": "2026-12-21T15:58:00+08:00",
+      "sale_status": "On sale",
+      "sale_status_raw": "公開發售",
+      "category": "Concert",
+      "url": "https://shows.cityline.com/tc/2027/hongryeon.html",
+      "image_url": "https://shows.cityline.com/images/2026/202611171514742.jpg?format=auto&width=300",
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35354",
@@ -2770,8 +3094,8 @@
       "url": "https://shows.cityline.com/tc/2027/philipchanconcert.html",
       "image_url": "https://shows.cityline.com/images/2026/202612171559115.jpg?format=auto&width=300",
       "first_seen": "2026-12-23T14:01:27+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15027",
@@ -2802,8 +3126,8 @@
       "url": "https://www.urbtix.hk/event-detail/15027",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15666",
@@ -2849,8 +3173,8 @@
       "url": "https://www.urbtix.hk/event-detail/15666",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15952",
@@ -2881,8 +3205,8 @@
       "url": "https://www.urbtix.hk/event-detail/15952",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15939",
@@ -2913,8 +3237,8 @@
       "url": "https://www.urbtix.hk/event-detail/15939",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15946",
@@ -2945,8 +3269,8 @@
       "url": "https://www.urbtix.hk/event-detail/15946",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15951",
@@ -2977,8 +3301,8 @@
       "url": "https://www.urbtix.hk/event-detail/15951",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15674",
@@ -3009,8 +3333,8 @@
       "url": "https://www.urbtix.hk/event-detail/15674",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15747",
@@ -3041,8 +3365,8 @@
       "url": "https://www.urbtix.hk/event-detail/15747",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15885",
@@ -3073,8 +3397,8 @@
       "url": "https://www.urbtix.hk/event-detail/15885",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15911",
@@ -3105,8 +3429,8 @@
       "url": "https://www.urbtix.hk/event-detail/15911",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15825",
@@ -3137,8 +3461,8 @@
       "url": "https://www.urbtix.hk/event-detail/15825",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15871",
@@ -3169,8 +3493,8 @@
       "url": "https://www.urbtix.hk/event-detail/15871",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15028",
@@ -3202,8 +3526,8 @@
       "url": "https://www.urbtix.hk/event-detail/15028",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15972",
@@ -3234,8 +3558,8 @@
       "url": "https://www.urbtix.hk/event-detail/15972",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15998",
@@ -3266,8 +3590,8 @@
       "url": "https://www.urbtix.hk/event-detail/15998",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15907",
@@ -3298,8 +3622,8 @@
       "url": "https://www.urbtix.hk/event-detail/15907",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15950",
@@ -3330,8 +3654,8 @@
       "url": "https://www.urbtix.hk/event-detail/15950",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15029",
@@ -3362,8 +3686,8 @@
       "url": "https://www.urbtix.hk/event-detail/15029",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15882",
@@ -3396,8 +3720,8 @@
       "url": "https://www.urbtix.hk/event-detail/15882",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16007",
@@ -3429,8 +3753,8 @@
       "url": "https://www.urbtix.hk/event-detail/16007",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16031",
@@ -3461,8 +3785,8 @@
       "url": "https://www.urbtix.hk/event-detail/16031",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16041",
@@ -3493,8 +3817,8 @@
       "url": "https://www.urbtix.hk/event-detail/16041",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16029",
@@ -3525,8 +3849,8 @@
       "url": "https://www.urbtix.hk/event-detail/16029",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15967",
@@ -3557,8 +3881,8 @@
       "url": "https://www.urbtix.hk/event-detail/15967",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15980",
@@ -3589,8 +3913,8 @@
       "url": "https://www.urbtix.hk/event-detail/15980",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15935",
@@ -3621,8 +3945,8 @@
       "url": "https://www.urbtix.hk/event-detail/15935",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15886",
@@ -3653,8 +3977,8 @@
       "url": "https://www.urbtix.hk/event-detail/15886",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15834",
@@ -3685,8 +4009,8 @@
       "url": "https://www.urbtix.hk/event-detail/15834",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15943",
@@ -3719,8 +4043,8 @@
       "url": "https://www.urbtix.hk/event-detail/15943",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15030",
@@ -3752,8 +4076,8 @@
       "url": "https://www.urbtix.hk/event-detail/15030",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15780",
@@ -3784,8 +4108,8 @@
       "url": "https://www.urbtix.hk/event-detail/15780",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16028",
@@ -3818,8 +4142,8 @@
       "url": "https://www.urbtix.hk/event-detail/16028",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15750",
@@ -3851,8 +4175,8 @@
       "url": "https://www.urbtix.hk/event-detail/15750",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15990",
@@ -3883,8 +4207,8 @@
       "url": "https://www.urbtix.hk/event-detail/15990",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15982",
@@ -3915,8 +4239,8 @@
       "url": "https://www.urbtix.hk/event-detail/15982",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16006",
@@ -3947,8 +4271,8 @@
       "url": "https://www.urbtix.hk/event-detail/16006",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15884",
@@ -3979,8 +4303,8 @@
       "url": "https://www.urbtix.hk/event-detail/15884",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15926",
@@ -4014,8 +4338,8 @@
       "url": "https://www.urbtix.hk/event-detail/15926",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16039",
@@ -4046,8 +4370,8 @@
       "url": "https://www.urbtix.hk/event-detail/16039",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15811",
@@ -4078,8 +4402,8 @@
       "url": "https://www.urbtix.hk/event-detail/15811",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15897",
@@ -4110,8 +4434,8 @@
       "url": "https://www.urbtix.hk/event-detail/15897",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15042",
@@ -4142,8 +4466,8 @@
       "url": "https://www.urbtix.hk/event-detail/15042",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15953",
@@ -4174,8 +4498,8 @@
       "url": "https://www.urbtix.hk/event-detail/15953",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15959",
@@ -4206,8 +4530,8 @@
       "url": "https://www.urbtix.hk/event-detail/15959",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15960",
@@ -4238,8 +4562,8 @@
       "url": "https://www.urbtix.hk/event-detail/15960",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15031",
@@ -4270,8 +4594,8 @@
       "url": "https://www.urbtix.hk/event-detail/15031",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15977",
@@ -4303,8 +4627,8 @@
       "url": "https://www.urbtix.hk/event-detail/15977",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15962",
@@ -4335,8 +4659,8 @@
       "url": "https://www.urbtix.hk/event-detail/15962",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15984",
@@ -4367,8 +4691,8 @@
       "url": "https://www.urbtix.hk/event-detail/15984",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15985",
@@ -4400,8 +4724,8 @@
       "url": "https://www.urbtix.hk/event-detail/15985",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15032",
@@ -4432,8 +4756,8 @@
       "url": "https://www.urbtix.hk/event-detail/15032",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15983",
@@ -4464,8 +4788,8 @@
       "url": "https://www.urbtix.hk/event-detail/15983",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15921",
@@ -4498,8 +4822,8 @@
       "url": "https://www.urbtix.hk/event-detail/15921",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15987",
@@ -4530,8 +4854,8 @@
       "url": "https://www.urbtix.hk/event-detail/15987",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16015",
@@ -4563,8 +4887,8 @@
       "url": "https://www.urbtix.hk/event-detail/16015",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15033",
@@ -4595,8 +4919,8 @@
       "url": "https://www.urbtix.hk/event-detail/15033",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15887",
@@ -4627,8 +4951,8 @@
       "url": "https://www.urbtix.hk/event-detail/15887",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15986",
@@ -4662,8 +4986,8 @@
       "url": "https://www.urbtix.hk/event-detail/15986",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15038",
@@ -4694,8 +5018,8 @@
       "url": "https://www.urbtix.hk/event-detail/15038",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15988",
@@ -4726,8 +5050,8 @@
       "url": "https://www.urbtix.hk/event-detail/15988",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16042",
@@ -4758,8 +5082,8 @@
       "url": "https://www.urbtix.hk/event-detail/16042",
       "image_url": null,
       "first_seen": "2026-12-20T13:01:55+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16005",
@@ -4791,8 +5115,8 @@
       "url": "https://www.urbtix.hk/event-detail/16005",
       "image_url": null,
       "first_seen": "2026-12-23T07:07:45+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16019",
@@ -4823,8 +5147,8 @@
       "url": "https://www.urbtix.hk/event-detail/16019",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15682",
@@ -4856,8 +5180,8 @@
       "url": "https://www.urbtix.hk/event-detail/15682",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15979",
@@ -4888,8 +5212,8 @@
       "url": "https://www.urbtix.hk/event-detail/15979",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16036",
@@ -4920,8 +5244,8 @@
       "url": "https://www.urbtix.hk/event-detail/16036",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15976",
@@ -4955,8 +5279,8 @@
       "url": "https://www.urbtix.hk/event-detail/15976",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15735",
@@ -4988,8 +5312,8 @@
       "url": "https://www.urbtix.hk/event-detail/15735",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15964",
@@ -5020,8 +5344,8 @@
       "url": "https://www.urbtix.hk/event-detail/15964",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15853",
@@ -5053,8 +5377,8 @@
       "url": "https://www.urbtix.hk/event-detail/15853",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15981",
@@ -5085,8 +5409,8 @@
       "url": "https://www.urbtix.hk/event-detail/15981",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15665",
@@ -5117,8 +5441,8 @@
       "url": "https://www.urbtix.hk/event-detail/15665",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:14934",
@@ -5150,8 +5474,8 @@
       "url": "https://www.urbtix.hk/event-detail/14934",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15899",
@@ -5182,8 +5506,8 @@
       "url": "https://www.urbtix.hk/event-detail/15899",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15975",
@@ -5214,8 +5538,8 @@
       "url": "https://www.urbtix.hk/event-detail/15975",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15700",
@@ -5247,8 +5571,8 @@
       "url": "https://www.urbtix.hk/event-detail/15700",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15858",
@@ -5281,8 +5605,8 @@
       "url": "https://www.urbtix.hk/event-detail/15858",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16003",
@@ -5313,8 +5637,8 @@
       "url": "https://www.urbtix.hk/event-detail/16003",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:16020",
@@ -5345,8 +5669,8 @@
       "url": "https://www.urbtix.hk/event-detail/16020",
       "image_url": null,
       "first_seen": "2026-12-18T06:06:13+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15675",
@@ -5377,8 +5701,8 @@
       "url": "https://www.urbtix.hk/event-detail/15675",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15043",
@@ -5410,8 +5734,8 @@
       "url": "https://www.urbtix.hk/event-detail/15043",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15685",
@@ -5442,8 +5766,8 @@
       "url": "https://www.urbtix.hk/event-detail/15685",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15044",
@@ -5475,8 +5799,8 @@
       "url": "https://www.urbtix.hk/event-detail/15044",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:14939",
@@ -5508,8 +5832,8 @@
       "url": "https://www.urbtix.hk/event-detail/14939",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15046",
@@ -5541,8 +5865,8 @@
       "url": "https://www.urbtix.hk/event-detail/15046",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15048",
@@ -5574,8 +5898,8 @@
       "url": "https://www.urbtix.hk/event-detail/15048",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15049",
@@ -5606,8 +5930,8 @@
       "url": "https://www.urbtix.hk/event-detail/15049",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15050",
@@ -5639,8 +5963,8 @@
       "url": "https://www.urbtix.hk/event-detail/15050",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15051",
@@ -5672,8 +5996,8 @@
       "url": "https://www.urbtix.hk/event-detail/15051",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15052",
@@ -5705,8 +6029,8 @@
       "url": "https://www.urbtix.hk/event-detail/15052",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:14935",
@@ -5738,8 +6062,8 @@
       "url": "https://www.urbtix.hk/event-detail/14935",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15053",
@@ -5771,8 +6095,8 @@
       "url": "https://www.urbtix.hk/event-detail/15053",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15054",
@@ -5803,8 +6127,8 @@
       "url": "https://www.urbtix.hk/event-detail/15054",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "urbtix:15055",
@@ -5835,8 +6159,8 @@
       "url": "https://www.urbtix.hk/event-detail/15055",
       "image_url": null,
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:29861",
@@ -5867,8 +6191,8 @@
       "url": "https://shows.cityline.com/tc/2027/westlife25selectedhsbc.html",
       "image_url": "https://shows.cityline.com/images/2026/202607151041213.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:31524",
@@ -5897,8 +6221,8 @@
       "url": "https://presales.cityline.com/tc/2027/bndpresale27.html",
       "image_url": "https://shows.cityline.com/images/2026/202609021416033.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:32332",
@@ -5927,8 +6251,8 @@
       "url": "https://priority.cityline.com/tc/2026/aboutlifeandylifehk.html",
       "image_url": "https://shows.cityline.com/images/2026/202609081045225.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:32542",
@@ -5957,8 +6281,8 @@
       "url": "https://presales.cityline.com/tc/2027/monstiezpresale.html",
       "image_url": "https://shows.cityline.com/images/2026/202609170955626.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:32489",
@@ -5987,8 +6311,8 @@
       "url": "https://presales.cityline.com/tc/2027/babymonsterhsbcpresale.html",
       "image_url": "https://shows.cityline.com/images/2026/202609170956056.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:31544",
@@ -6017,8 +6341,8 @@
       "url": "https://shows.cityline.com/tc/2027/bndgos27.html",
       "image_url": "https://shows.cityline.com/images/2026/202609181122972.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:32385",
@@ -6047,8 +6371,8 @@
       "url": "https://shows.cityline.com/tc/2027/babymonsterworldtour.html",
       "image_url": "https://shows.cityline.com/images/2026/202609281008845.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:33777",
@@ -6077,8 +6401,8 @@
       "url": "https://priority.cityline.com/tc/2027/garethtlive.html",
       "image_url": "https://shows.cityline.com/images/2026/202610261132584.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34181",
@@ -6107,8 +6431,8 @@
       "url": "https://presales.cityline.com/tc/2027/mcpskatseye.html",
       "image_url": "https://shows.cityline.com/images/2026/202611041407500.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34252",
@@ -6137,8 +6461,8 @@
       "url": "https://presales.cityline.com/tc/2027/mckatseyepfps.html",
       "image_url": "https://shows.cityline.com/images/2026/202611041418616.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34937",
@@ -6167,8 +6491,8 @@
       "url": "https://presales.cityline.com/tc/2027/jxjourneyintohk.html",
       "image_url": "https://shows.cityline.com/images/2026/202611240950863.jpeg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:34272",
@@ -6197,8 +6521,8 @@
       "url": "https://shows.cityline.com/tc/2027/wildkatseyeworld.html",
       "image_url": "https://shows.cityline.com/images/2026/202611041423944.jpg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     },
     {
       "id": "cityline:35144",
@@ -6227,8 +6551,8 @@
       "url": "https://shows.cityline.com/tc/2027/elementslive.html",
       "image_url": "https://shows.cityline.com/images/2026/202612071049410.jpeg?format=auto&width=300",
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-23T14:01:27+08:00",
-      "fetched_at": "2026-12-23T14:01:27+08:00"
+      "last_seen": "2026-12-23T21:50:28+08:00",
+      "fetched_at": "2026-12-23T21:50:28+08:00"
     }
   ]
 }
