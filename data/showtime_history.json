@@ -1102,5 +1102,13 @@
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
     }
+  },
+  "hkmovie:03eec759-bda8-4f50-af4e-51001fd631fe": {
+    "2026-12-24": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
+    }
   }
 }
