@@ -59,6 +59,12 @@
       "showtimes_next_3d": 1,
       "avg_showtimes_per_day": 1.0,
       "last_scheduled_date": "2027-01-03"
+    },
+    "2026-12-27": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
+      "last_scheduled_date": "2027-01-03"
     }
   },
   "hkmovie:a03002d6-0381-4d6c-9329-0d11449acd3a": {
@@ -120,6 +126,12 @@
       "cinema_count": 15,
       "showtimes_next_3d": 15,
       "avg_showtimes_per_day": 15.0,
+      "last_scheduled_date": "2027-01-03"
+    },
+    "2026-12-27": {
+      "cinema_count": 16,
+      "showtimes_next_3d": 21,
+      "avg_showtimes_per_day": 21.0,
       "last_scheduled_date": "2027-01-03"
     }
   },
@@ -183,6 +195,12 @@
       "showtimes_next_3d": 30,
       "avg_showtimes_per_day": 30.0,
       "last_scheduled_date": "2027-01-03"
+    },
+    "2026-12-27": {
+      "cinema_count": 20,
+      "showtimes_next_3d": 29,
+      "avg_showtimes_per_day": 29.0,
+      "last_scheduled_date": "2027-01-03"
     }
   },
   "hkmovie:4c06c8d8-4b41-40d2-a39f-44ba0283b852": {
@@ -241,6 +259,12 @@
       "last_scheduled_date": "2027-01-03"
     },
     "2026-12-26": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": "2027-01-03"
+    },
+    "2026-12-27": {
       "cinema_count": 1,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
@@ -307,6 +331,12 @@
       "showtimes_next_3d": 3,
       "avg_showtimes_per_day": 3.0,
       "last_scheduled_date": "2026-12-30"
+    },
+    "2026-12-27": {
+      "cinema_count": 4,
+      "showtimes_next_3d": 4,
+      "avg_showtimes_per_day": 4.0,
+      "last_scheduled_date": "2026-12-30"
     }
   },
   "hkmovie:1fbfcd32-82b3-44d3-9de9-3072a17217f8": {
@@ -365,6 +395,12 @@
       "last_scheduled_date": "2026-12-30"
     },
     "2026-12-26": {
+      "cinema_count": 2,
+      "showtimes_next_3d": 2,
+      "avg_showtimes_per_day": 2.0,
+      "last_scheduled_date": "2026-12-30"
+    },
+    "2026-12-27": {
       "cinema_count": 2,
       "showtimes_next_3d": 2,
       "avg_showtimes_per_day": 2.0,
@@ -431,6 +467,12 @@
       "showtimes_next_3d": 3,
       "avg_showtimes_per_day": 3.0,
       "last_scheduled_date": "2026-12-28"
+    },
+    "2026-12-27": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
+      "last_scheduled_date": "2026-12-29"
     }
   },
   "hkmovie:0328ceea-5a7b-4784-80e3-da943c3012eb": {
@@ -489,6 +531,12 @@
       "last_scheduled_date": "2027-01-02"
     },
     "2026-12-26": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
+      "last_scheduled_date": "2027-01-02"
+    },
+    "2026-12-27": {
       "cinema_count": 1,
       "showtimes_next_3d": 1,
       "avg_showtimes_per_day": 1.0,
@@ -554,6 +602,12 @@
       "cinema_count": 2,
       "showtimes_next_3d": 3,
       "avg_showtimes_per_day": 3.0,
+      "last_scheduled_date": "2027-01-03"
+    },
+    "2026-12-27": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
       "last_scheduled_date": "2027-01-03"
     }
   },
@@ -639,6 +693,12 @@
       "last_scheduled_date": null
     },
     "2026-12-26": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": "2027-01-09"
+    },
+    "2026-12-27": {
       "cinema_count": 1,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
@@ -855,6 +915,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": "2026-12-30"
+    },
+    "2026-12-27": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": "2026-12-30"
     }
   },
   "hkmovie:9d14b92d-2bce-42cc-885b-efe9b8e795d0": {
@@ -931,6 +997,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
+    },
+    "2026-12-27": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
     }
   },
   "hkmovie:3333705b-1e52-4996-8892-110ef7c1872c": {
@@ -989,6 +1061,12 @@
       "last_scheduled_date": null
     },
     "2026-12-26": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
+    },
+    "2026-12-27": {
       "cinema_count": 0,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
@@ -1055,6 +1133,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
+    },
+    "2026-12-27": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
     }
   },
   "hkmovie:a3432734-2538-49df-b29d-fc07dbe0e5a6": {
@@ -1117,6 +1201,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
+    },
+    "2026-12-27": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
     }
   },
   "hkmovie:03fe5434-bfdb-4ab4-a41c-1c3b653911da": {
@@ -1173,6 +1263,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
+    },
+    "2026-12-27": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
     }
   },
   "hkmovie:575a966f-fbee-4a43-a3c7-dd0b10b217e6": {
@@ -1223,6 +1319,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
+    },
+    "2026-12-27": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
     }
   },
   "hkmovie:233c3076-ba27-4cd0-9416-dc56983b0f19": {
@@ -1261,6 +1363,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": "2026-12-31"
+    },
+    "2026-12-27": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": "2026-12-31"
     }
   },
   "hkmovie:737984cb-60d7-4085-94e3-af58d1bd6da1": {
@@ -1293,6 +1401,12 @@
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
       "last_scheduled_date": null
+    },
+    "2026-12-27": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
     }
   },
   "hkmovie:6a1b0442-d704-4e0c-ae1f-21837ad53f84": {
@@ -1321,6 +1435,12 @@
       "last_scheduled_date": "2027-01-03"
     },
     "2026-12-26": {
+      "cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": "2027-01-03"
+    },
+    "2026-12-27": {
       "cinema_count": 1,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
@@ -1369,6 +1489,12 @@
       "last_scheduled_date": null
     },
     "2026-12-26": {
+      "cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "last_scheduled_date": null
+    },
+    "2026-12-27": {
       "cinema_count": 0,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
