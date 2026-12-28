@@ -1071,10 +1071,10 @@
       "last_scheduled_date": null
     },
     "2026-12-28": {
-      "cinema_count": 0,
+      "cinema_count": 9,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
-      "last_scheduled_date": null
+      "last_scheduled_date": "2027-01-11"
     }
   },
   "hkmovie:3333705b-1e52-4996-8892-110ef7c1872c": {
