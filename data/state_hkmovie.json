@@ -1,18 +1,18 @@
 {
   "source": "hkmovie",
   "label": "HKMovie",
-  "last_success_at": "2026-12-28T14:35:01+08:00",
-  "last_attempt_at": "2026-12-28T14:35:01+08:00",
+  "last_success_at": "2026-12-29T06:29:02+08:00",
+  "last_attempt_at": "2026-12-29T06:29:02+08:00",
   "status": "ok",
   "stale": false,
   "error": null,
   "meta": {
     "catalog_total": 192,
-    "details_fetched": 23,
-    "cache_hits": 169,
+    "details_fetched": 27,
+    "cache_hits": 165,
     "detail_errors": 0,
     "anime_count": 7,
-    "possible_anime_count": 14
+    "possible_anime_count": 15
   },
   "seen_registry": {
     "hkmovie:dee6cf2f-ca5b-4b35-91de-c06a63ebd7b6": "2026-12-17T23:59:26+08:00",
@@ -42,7 +42,8 @@
     "hkmovie:6a1b0442-d704-4e0c-ae1f-21837ad53f84": "2026-12-22T22:01:46+08:00",
     "hkmovie:23b8700d-bdeb-47d4-aaab-06560177bc03": "2026-12-23T21:50:28+08:00",
     "hkmovie:6da0e6bb-f9b1-4d7a-99ba-70ec5f5f2952": "2026-12-23T21:50:28+08:00",
-    "hkmovie:03eec759-bda8-4f50-af4e-51001fd631fe": "2026-12-24T14:05:31+08:00"
+    "hkmovie:03eec759-bda8-4f50-af4e-51001fd631fe": "2026-12-24T14:05:31+08:00",
+    "hkmovie:4dff485c-9a9e-483c-9c9b-3429525e4e2f": "2026-12-29T06:29:02+08:00"
   },
   "items": [
     {
@@ -73,9 +74,10 @@
         "2027-01-08",
         "2027-01-09",
         "2027-01-10",
-        "2027-01-11"
+        "2027-01-11",
+        "2027-01-12"
       ],
-      "last_scheduled_date": "2027-01-11",
+      "last_scheduled_date": "2027-01-12",
       "observed_showtime_dates": [
         "2027-01-07"
       ],
@@ -194,9 +196,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
             "日語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -215,9 +217,9 @@
           "district": 4,
           "region": 1,
           "versions": [
-            "I",
             "日語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -236,9 +238,9 @@
           "district": 5,
           "region": 1,
           "versions": [
-            "I",
             "日語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -293,8 +295,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:dee6cf2f-ca5b-4b35-91de-c06a63ebd7b6",
@@ -375,8 +377,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:049adfc9-3461-4b41-bdeb-e9753ba787fe",
@@ -402,7 +404,6 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
@@ -412,13 +413,54 @@
       ],
       "last_scheduled_date": "2027-01-03",
       "observed_showtime_dates": [
-        "2026-12-28"
+        "2026-12-29"
       ],
-      "hk_cinema_count": 8,
-      "showtimes_next_3d": 9,
-      "avg_showtimes_per_day": 9.0,
-      "hkmovie_total_showcount": 117,
+      "hk_cinema_count": 16,
+      "showtimes_next_3d": 31,
+      "avg_showtimes_per_day": 31.0,
+      "hkmovie_total_showcount": 182,
       "showtimes": [
+        {
+          "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
+          "cinema": "K11 Art House",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "2D",
+            "英語",
+            "I"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T12:30:00+08:00",
+              "date": "2026-12-29",
+              "time": "12:30",
+              "house": "2院",
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136477"
+            }
+          ]
+        },
+        {
+          "cinema_id": "7ef4dcd9-f900-4335-ab7c-e15f60beaddb",
+          "cinema": "影藝戲院 (Megabox)",
+          "district": 5,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T11:55:00+08:00",
+              "date": "2026-12-29",
+              "time": "11:55",
+              "house": "2院",
+              "price_hkd": 40,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/113975"
+            }
+          ]
+        },
         {
           "cinema_id": "7d05f5e6-7897-4a6f-8a14-0de97f2a9b56",
           "cinema": "影藝戲院 (荷里活)",
@@ -430,12 +472,28 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T19:50:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T09:05:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:05",
+              "house": "6院",
+              "price_hkd": 60,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/114358"
+            },
+            {
+              "start_time": "2026-12-29T14:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:10",
+              "house": "3院",
+              "price_hkd": 65,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/114315"
+            },
+            {
+              "start_time": "2026-12-29T19:50:00+08:00",
+              "date": "2026-12-29",
               "time": "19:50",
               "house": "2院",
-              "price_hkd": 40,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/114296"
+              "price_hkd": 65,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/114357"
             }
           ]
         },
@@ -450,12 +508,77 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T20:00:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T09:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:00",
+              "house": "4院",
+              "price_hkd": 60,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/114093"
+            },
+            {
+              "start_time": "2026-12-29T14:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:10",
+              "house": "2院",
+              "price_hkd": 65,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/114092"
+            },
+            {
+              "start_time": "2026-12-29T20:00:00+08:00",
+              "date": "2026-12-29",
               "time": "20:00",
               "house": "6院",
-              "price_hkd": 40,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/114489"
+              "price_hkd": 65,
+              "ticket_url": "https://cinearthouse.com.hk/hk/show/114094"
+            }
+          ]
+        },
+        {
+          "cinema_id": "4324b79e-b551-4342-a81f-3f7f630f76c7",
+          "cinema": "the sky (奧海城)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T12:25:00+08:00",
+              "date": "2026-12-29",
+              "time": "12:25",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=636582&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "f014532e-2605-4bd3-8054-b288ba458518",
+          "cinema": "MOViE MOViE Pacific Place (金鐘)",
+          "district": 3,
+          "region": 0,
+          "versions": [
+            "英語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T10:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "10:10",
+              "house": "House 4",
+              "price_hkd": 80,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206734"
+            },
+            {
+              "start_time": "2026-12-29T14:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:10",
+              "house": "House 4",
+              "price_hkd": 110,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206736"
             }
           ]
         },
@@ -465,18 +588,89 @@
           "district": 8,
           "region": 1,
           "versions": [
+            "粵語",
             "I",
-            "英語",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T17:05:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T12:15:00+08:00",
+              "date": "2026-12-29",
+              "time": "12:15",
+              "house": "3院",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206524"
+            }
+          ]
+        },
+        {
+          "cinema_id": "b4498f2d-e64f-4d67-ab6c-e2f9e11fda80",
+          "cinema": "B+ cinema MOKO (旺角東)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "英語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T17:05:00+08:00",
+              "date": "2026-12-29",
               "time": "17:05",
               "house": "3院",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206509"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206526"
+            }
+          ]
+        },
+        {
+          "cinema_id": "bd3eba6c-14f3-4f0d-be4f-360bd8e6ddab",
+          "cinema": "PALACE ifc",
+          "district": 0,
+          "region": 0,
+          "versions": [
+            "英語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T10:30:00+08:00",
+              "date": "2026-12-29",
+              "time": "10:30",
+              "house": "House 3",
+              "price_hkd": 80,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206337"
+            },
+            {
+              "start_time": "2026-12-29T13:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:00",
+              "house": "House 4",
+              "price_hkd": 110,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206343"
+            }
+          ]
+        },
+        {
+          "cinema_id": "eee8dc8a-32e0-40d4-ba49-554ba1791600",
+          "cinema": "百老匯戲院 - 旺角",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T12:55:00+08:00",
+              "date": "2026-12-29",
+              "time": "12:55",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206536"
             }
           ]
         },
@@ -492,12 +686,20 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:20:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T11:15:00+08:00",
+              "date": "2026-12-29",
+              "time": "11:15",
+              "house": "House 4",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206460"
+            },
+            {
+              "start_time": "2026-12-29T15:20:00+08:00",
+              "date": "2026-12-29",
               "time": "15:20",
-              "house": "House 1",
-              "price_hkd": 90,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206428"
+              "house": "House 5",
+              "price_hkd": 75,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206467"
             }
           ]
         },
@@ -513,12 +715,41 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:25:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T11:05:00+08:00",
+              "date": "2026-12-29",
+              "time": "11:05",
+              "house": "House 2",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/207316"
+            },
+            {
+              "start_time": "2026-12-29T15:25:00+08:00",
+              "date": "2026-12-29",
               "time": "15:25",
               "house": "House 1",
-              "price_hkd": 85,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207285"
+              "price_hkd": 75,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/207311"
+            }
+          ]
+        },
+        {
+          "cinema_id": "c2114b98-6de4-4fbe-b097-9b0b364ab77c",
+          "cinema": "百老匯戲院 - 荃灣",
+          "district": 15,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T08:40:00+08:00",
+              "date": "2026-12-29",
+              "time": "08:40",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/207569"
             }
           ]
         },
@@ -528,18 +759,26 @@
           "district": 17,
           "region": 2,
           "versions": [
+            "粵語",
             "I",
-            "英語",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T19:25:00+08:00",
-              "date": "2026-12-28",
-              "time": "19:25",
+              "start_time": "2026-12-29T11:30:00+08:00",
+              "date": "2026-12-29",
+              "time": "11:30",
+              "house": "House 2",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206784"
+            },
+            {
+              "start_time": "2026-12-29T14:25:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:25",
               "house": "House 7",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206775"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206810"
             }
           ]
         },
@@ -555,12 +794,12 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T17:50:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T17:50:00+08:00",
+              "date": "2026-12-29",
               "time": "17:50",
               "house": "House 4",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206374"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206410"
             }
           ]
         },
@@ -570,18 +809,34 @@
           "district": 1,
           "region": 0,
           "versions": [
-            "I",
             "英語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T19:55:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T11:15:00+08:00",
+              "date": "2026-12-29",
+              "time": "11:15",
+              "house": "House 1",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206390"
+            },
+            {
+              "start_time": "2026-12-29T13:55:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:55",
+              "house": "House 2",
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206397"
+            },
+            {
+              "start_time": "2026-12-29T19:55:00+08:00",
+              "date": "2026-12-29",
               "time": "19:55",
               "house": "House 4",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206375"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206411"
             }
           ]
         },
@@ -591,25 +846,62 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
             "英語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T17:45:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T10:40:00+08:00",
+              "date": "2026-12-29",
+              "time": "10:40",
+              "house": "House 11",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206858"
+            },
+            {
+              "start_time": "2026-12-29T15:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "15:00",
+              "house": "House 2",
+              "price_hkd": 90,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206820"
+            },
+            {
+              "start_time": "2026-12-29T17:45:00+08:00",
+              "date": "2026-12-29",
               "time": "17:45",
               "house": "House 4",
-              "price_hkd": 110,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206263"
+              "price_hkd": 90,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206831"
+            }
+          ]
+        },
+        {
+          "cinema_id": "461ea2ab-238f-43b1-b6b8-28a2b6c09d28",
+          "cinema": "新光黃埔",
+          "district": 4,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T14:05:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:05",
+              "house": "House 1",
+              "price_hkd": 80,
+              "ticket_url": "https://www.swtheater.com/utsvInternet/Sunbeam/performance?event=279&perfId=10498&lang=zh"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:a03002d6-0381-4d6c-9329-0d11449acd3a",
@@ -638,7 +930,6 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
@@ -650,12 +941,12 @@
       ],
       "last_scheduled_date": "2027-01-10",
       "observed_showtime_dates": [
-        "2026-12-28"
+        "2026-12-29"
       ],
-      "hk_cinema_count": 10,
-      "showtimes_next_3d": 12,
-      "avg_showtimes_per_day": 12.0,
-      "hkmovie_total_showcount": 96,
+      "hk_cinema_count": 20,
+      "showtimes_next_3d": 28,
+      "avg_showtimes_per_day": 28.0,
+      "hkmovie_total_showcount": 143,
       "showtimes": [
         {
           "cinema_id": "371d7001-8bbe-4877-8d32-cd294a749b23",
@@ -668,12 +959,52 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:00:00+08:00",
-              "date": "2026-12-28",
-              "time": "15:00",
+              "start_time": "2026-12-29T14:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:10",
               "house": "House 5",
-              "price_hkd": 100,
-              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=635298&cinemaId=57006&lang=zh_TW&utm_f=hkmovie6app"
+              "price_hkd": 65,
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=635300&cinemaId=57006&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "e73ab139-2857-4084-adea-8844056e8c06",
+          "cinema": "英皇戲院（將軍澳康城）",
+          "district": 12,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T13:25:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:25",
+              "house": "House 5",
+              "price_hkd": 65,
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=635544&cinemaId=57008&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "316935ba-30cc-417b-a03a-c0974cc6025e",
+          "cinema": "英皇戲院（屯門新都商場）",
+          "district": 16,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T14:20:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:20",
+              "house": "House 3",
+              "price_hkd": 50,
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=636323&cinemaId=57010&lang=zh_TW&utm_f=hkmovie6app"
             }
           ]
         },
@@ -683,18 +1014,26 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
             "粵語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:05:00+08:00",
-              "date": "2026-12-28",
-              "time": "15:05",
+              "start_time": "2026-12-29T13:05:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:05",
               "house": "5院",
-              "price_hkd": 110,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136454"
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136492"
+            },
+            {
+              "start_time": "2026-12-29T22:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "22:00",
+              "house": "2院",
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136480"
             }
           ]
         },
@@ -704,18 +1043,76 @@
           "district": 4,
           "region": 1,
           "versions": [
-            "I",
             "粵語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T17:30:00+08:00",
-              "date": "2026-12-28",
-              "time": "17:30",
-              "house": "House 6",
-              "price_hkd": 80,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=022&si=49605"
+              "start_time": "2026-12-29T10:05:00+08:00",
+              "date": "2026-12-29",
+              "time": "10:05",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=022&si=49621"
+            },
+            {
+              "start_time": "2026-12-29T15:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "15:00",
+              "house": "House 7",
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=022&si=49638"
+            }
+          ]
+        },
+        {
+          "cinema_id": "1afa81b6-7145-45c9-ab07-c13d083a3135",
+          "cinema": "Movie Town",
+          "district": 13,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "2D",
+            "I"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T09:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:10",
+              "house": "House FX 4",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=014&si=119032"
+            }
+          ]
+        },
+        {
+          "cinema_id": "ec47af5d-18a8-41b9-9dd8-b0759d3a290c",
+          "cinema": "Festival Grand Cinema",
+          "district": 4,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "2D",
+            "I"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T09:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:10",
+              "house": "House 2",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=012&si=167901"
+            },
+            {
+              "start_time": "2026-12-29T17:25:00+08:00",
+              "date": "2026-12-29",
+              "time": "17:25",
+              "house": "House 3",
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=012&si=167908"
             }
           ]
         },
@@ -725,18 +1122,18 @@
           "district": 12,
           "region": 2,
           "versions": [
-            "I",
             "粵語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T16:20:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T16:20:00+08:00",
+              "date": "2026-12-29",
               "time": "16:20",
               "house": "House 6",
-              "price_hkd": 100,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=009&si=190465"
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=009&si=190486"
             }
           ]
         },
@@ -746,26 +1143,26 @@
           "district": 5,
           "region": 1,
           "versions": [
-            "I",
             "粵語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:15:00+08:00",
-              "date": "2026-12-28",
-              "time": "15:15",
-              "house": "House 4",
-              "price_hkd": 100,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243166"
+              "start_time": "2026-12-29T09:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:00",
+              "house": "House FX 3",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243182"
             },
             {
-              "start_time": "2026-12-28T18:00:00+08:00",
-              "date": "2026-12-28",
-              "time": "18:00",
+              "start_time": "2026-12-29T17:50:00+08:00",
+              "date": "2026-12-29",
+              "time": "17:50",
               "house": "House FX 3",
-              "price_hkd": 100,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243164"
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243187"
             }
           ]
         },
@@ -780,12 +1177,32 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:45:00+08:00",
-              "date": "2026-12-28",
-              "time": "15:45",
+              "start_time": "2026-12-29T15:20:00+08:00",
+              "date": "2026-12-29",
+              "time": "15:20",
               "house": "House 4",
               "price_hkd": 70,
-              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=636561&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=636590&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "78d03437-bb22-47da-9f57-3ee738048544",
+          "cinema": "StagE",
+          "district": 16,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T14:20:00+08:00",
+              "date": "2026-12-29",
+              "time": "14:20",
+              "house": "House 1",
+              "price_hkd": 50,
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=636623&cinemaId=58002&lang=zh_TW&utm_f=hkmovie6app"
             }
           ]
         },
@@ -801,12 +1218,41 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T19:10:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T10:25:00+08:00",
+              "date": "2026-12-29",
+              "time": "10:25",
+              "house": "3院",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206523"
+            },
+            {
+              "start_time": "2026-12-29T19:10:00+08:00",
+              "date": "2026-12-29",
               "time": "19:10",
               "house": "3院",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206510"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206527"
+            }
+          ]
+        },
+        {
+          "cinema_id": "c2980135-7e94-46be-8e12-c5eeb956aa86",
+          "cinema": "B+ cinema apm (觀塘)",
+          "district": 5,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T13:30:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:30",
+              "house": "House 5",
+              "price_hkd": 75,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206466"
             }
           ]
         },
@@ -822,12 +1268,41 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T17:30:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T09:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:00",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/207321"
+            },
+            {
+              "start_time": "2026-12-29T17:30:00+08:00",
+              "date": "2026-12-29",
               "time": "17:30",
               "house": "House 1",
-              "price_hkd": 85,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207286"
+              "price_hkd": 75,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/207312"
+            }
+          ]
+        },
+        {
+          "cinema_id": "d362d964-d9a0-4320-a30a-fb5cf8f25e1c",
+          "cinema": "百老匯戲院 - 嘉湖銀座",
+          "district": 17,
+          "region": 2,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T09:00:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:00",
+              "house": "House 2",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/207360"
             }
           ]
         },
@@ -843,12 +1318,83 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T19:50:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T13:35:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:35",
+              "house": "House 2",
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206785"
+            },
+            {
+              "start_time": "2026-12-29T19:50:00+08:00",
+              "date": "2026-12-29",
               "time": "19:50",
               "house": "House 2",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206751"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206788"
+            }
+          ]
+        },
+        {
+          "cinema_id": "34d06818-aefc-4a3a-8ccf-598127705798",
+          "cinema": "MOViE MOViE Cityplaza (太古城)",
+          "district": 1,
+          "region": 0,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T09:15:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:15",
+              "house": "House 3",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206401"
+            }
+          ]
+        },
+        {
+          "cinema_id": "15d1fa6f-70ab-4c1a-b223-b4ed24a34f60",
+          "cinema": "PREMIERE ELEMENTS",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T13:15:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:15",
+              "house": "House 4",
+              "price_hkd": 90,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206829"
+            }
+          ]
+        },
+        {
+          "cinema_id": "5c353b44-ce00-4bc2-a1ca-b970242f55cb",
+          "cinema": "GALA CINEMA (朗豪坊)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "粵語",
+            "I",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T12:10:00+08:00",
+              "date": "2026-12-29",
+              "time": "12:10",
+              "house": "House 6",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206667"
             }
           ]
         },
@@ -863,27 +1409,27 @@
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T15:10:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T15:10:00+08:00",
+              "date": "2026-12-29",
               "time": "15:10",
               "house": "House 3",
               "price_hkd": 55,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=635826&utm_f=hkmovie6app"
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=635852&utm_f=hkmovie6app"
             },
             {
-              "start_time": "2026-12-28T18:40:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T18:40:00+08:00",
+              "date": "2026-12-29",
               "time": "18:40",
               "house": "House 1",
               "price_hkd": 68,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=635825&utm_f=hkmovie6app"
+              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=635858&utm_f=hkmovie6app"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:4c06c8d8-4b41-40d2-a39f-44ba0283b852",
@@ -924,11 +1470,11 @@
           "district": 8,
           "region": 1,
           "versions": [
+            "國語",
+            "日語",
             "2D",
             "粵語",
-            "國語",
-            "IIA",
-            "日語"
+            "IIA"
           ],
           "shows": [
             {
@@ -943,8 +1489,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:233c3076-ba27-4cd0-9416-dc56983b0f19",
@@ -975,8 +1521,8 @@
         "2026-12-31"
       ],
       "hk_cinema_count": 1,
-      "showtimes_next_3d": 0,
-      "avg_showtimes_per_day": 0.0,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
       "hkmovie_total_showcount": 1,
       "showtimes": [
         {
@@ -985,9 +1531,9 @@
           "district": 0,
           "region": 0,
           "versions": [
-            "I",
             "日語",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -1002,8 +1548,138 @@
         }
       ],
       "first_seen": "2026-12-21T23:23:21+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
+    },
+    {
+      "id": "hkmovie:3333705b-1e52-4996-8892-110ef7c1872c",
+      "uuid": "3333705b-1e52-4996-8892-110ef7c1872c",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "遊戲王：次元的黑暗面",
+      "title_en": null,
+      "release_date": "2027-01-07",
+      "runtime_min": 130,
+      "rating": "IIA",
+      "language": "日語,(中英文字幕)",
+      "subtitles": "中文,英文",
+      "genres": [
+        "動畫"
+      ],
+      "distributor": "羚邦娛樂有限公司",
+      "url": "https://hkmovie6.com/movie/3333705b-1e52-4996-8892-110ef7c1872c",
+      "poster_url": "https://storage.movie6.com/movie/5aa44_______B1_CMYK_HK_1797486254.jpg",
+      "short_note": "動畫 · 日語,(中英文字幕) · 字幕: 中文,英文",
+      "classification": "anime",
+      "classification_reason": "Genre: 動畫 · Language: 日語 · Distributor: 羚邦娛樂有限公司",
+      "status": "opening_soon",
+      "special_flags": [
+        "特別場"
+      ],
+      "scheduled_dates": [
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "last_scheduled_date": "2027-01-10",
+      "observed_showtime_dates": [
+        "2027-01-07"
+      ],
+      "hk_cinema_count": 4,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 16,
+      "showtimes": [
+        {
+          "cinema_id": "d18f2a50-b453-49a6-b306-978d0423e216",
+          "cinema": "英皇戲院（荃灣荃新天地）",
+          "district": 15,
+          "region": 2,
+          "versions": [
+            "特別場",
+            "日語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2027-01-07T21:55:00+08:00",
+              "date": "2027-01-07",
+              "time": "21:55",
+              "house": "House 2",
+              "price_hkd": 150,
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=636253&cinemaId=57007&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "371d7001-8bbe-4877-8d32-cd294a749b23",
+          "cinema": "英皇戲院 Plus+ (大圍圍方)",
+          "district": 13,
+          "region": 2,
+          "versions": [
+            "特別場",
+            "日語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2027-01-07T21:55:00+08:00",
+              "date": "2027-01-07",
+              "time": "21:55",
+              "house": "House 5",
+              "price_hkd": 150,
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=636247&cinemaId=57006&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "e73ab139-2857-4084-adea-8844056e8c06",
+          "cinema": "英皇戲院（將軍澳康城）",
+          "district": 12,
+          "region": 2,
+          "versions": [
+            "特別場",
+            "日語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2027-01-07T16:50:00+08:00",
+              "date": "2027-01-07",
+              "time": "16:50",
+              "house": "House 5",
+              "price_hkd": 150,
+              "ticket_url": "https://www.emperorcinemas.com/seat?wapid=ECML_WEB_PROD_S_MPS&scheduleId=636255&cinemaId=57008&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        },
+        {
+          "cinema_id": "95ce3a36-54d9-4e36-b5e8-918a3b8988ac",
+          "cinema": "MCL 德福戲院",
+          "district": 5,
+          "region": 1,
+          "versions": [
+            "特別場",
+            "日語",
+            "IIA",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2027-01-07T19:30:00+08:00",
+              "date": "2027-01-07",
+              "time": "19:30",
+              "house": "House 5",
+              "price_hkd": 150,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243240"
+            }
+          ]
+        }
+      ],
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:1fbfcd32-82b3-44d3-9de9-3072a17217f8",
@@ -1027,44 +1703,95 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "last_scheduled_date": "2026-12-30",
+      "last_scheduled_date": "2027-01-01",
       "observed_showtime_dates": [
-        "2026-12-28"
+        "2026-12-29"
       ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 1,
-      "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 9,
+      "hk_cinema_count": 3,
+      "showtimes_next_3d": 4,
+      "avg_showtimes_per_day": 4.0,
+      "hkmovie_total_showcount": 11,
       "showtimes": [
+        {
+          "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
+          "cinema": "K11 Art House",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "日語",
+            "IIA",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T17:30:00+08:00",
+              "date": "2026-12-29",
+              "time": "17:30",
+              "house": "10院",
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136505"
+            }
+          ]
+        },
+        {
+          "cinema_id": "95ce3a36-54d9-4e36-b5e8-918a3b8988ac",
+          "cinema": "MCL 德福戲院",
+          "district": 5,
+          "region": 1,
+          "versions": [
+            "日語",
+            "IIA",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T13:40:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:40",
+              "house": "House 4",
+              "price_hkd": 65,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243191"
+            }
+          ]
+        },
         {
           "cinema_id": "08190020-0e08-4dd5-b44f-59bacfb0728c",
           "cinema": "MY CINEMA YOHO MALL",
           "district": 17,
           "region": 2,
           "versions": [
-            "IIA",
             "日語",
+            "IIA",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T18:15:00+08:00",
-              "date": "2026-12-28",
+              "start_time": "2026-12-29T09:50:00+08:00",
+              "date": "2026-12-29",
+              "time": "09:50",
+              "house": "House 7",
+              "price_hkd": 60,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206808"
+            },
+            {
+              "start_time": "2026-12-29T18:15:00+08:00",
+              "date": "2026-12-29",
               "time": "18:15",
               "house": "House 2",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206750"
+              "price_hkd": 85,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206787"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:2ceaa07f-bfbc-44b3-9e9f-e9ec59c400a2",
@@ -1103,7 +1830,7 @@
       "hk_cinema_count": 2,
       "showtimes_next_3d": 0,
       "avg_showtimes_per_day": 0.0,
-      "hkmovie_total_showcount": 8,
+      "hkmovie_total_showcount": 9,
       "showtimes": [
         {
           "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
@@ -1111,10 +1838,10 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "2D",
-            "I",
+            "特別場",
             "粵語",
-            "特別場"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -1133,10 +1860,10 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "2D",
-            "I",
+            "特別場",
             "日語",
-            "特別場"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -1155,8 +1882,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "特別場",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1172,8 +1899,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:8dcd8611-1105-4164-a7f8-8cede6fa2e46",
@@ -1200,18 +1927,18 @@
       "status": "now_showing",
       "special_flags": [],
       "scheduled_dates": [
-        "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
-      "last_scheduled_date": "2026-12-30",
+      "last_scheduled_date": "2026-12-31",
       "observed_showtime_dates": [
-        "2026-12-28"
+        "2026-12-29"
       ],
       "hk_cinema_count": 1,
       "showtimes_next_3d": 1,
       "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 5,
+      "hkmovie_total_showcount": 4,
       "showtimes": [
         {
           "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
@@ -1219,26 +1946,87 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "I",
-            "法語",
             "日語",
+            "法語",
+            "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2026-12-28T18:15:00+08:00",
-              "date": "2026-12-28",
-              "time": "18:15",
+              "start_time": "2026-12-29T13:15:00+08:00",
+              "date": "2026-12-29",
+              "time": "13:15",
               "house": "House 4",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206900"
+              "price_hkd": 80,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/206917"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
+    },
+    {
+      "id": "hkmovie:bb96f1e5-3445-4a43-bd8d-4d9de233c298",
+      "uuid": "bb96f1e5-3445-4a43-bd8d-4d9de233c298",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "少女與戰車 最終章 ～第5話～",
+      "title_en": "GIRLS und PANZER das FINALE ~Chapter 5~",
+      "release_date": "2026-12-03",
+      "runtime_min": 54,
+      "rating": "I",
+      "language": null,
+      "subtitles": null,
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/bb96f1e5-3445-4a43-bd8d-4d9de233c298",
+      "poster_url": "https://storage.movie6.com/movie/96c7_V-15003_1795166508.jpg",
+      "short_note": null,
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "now_showing",
+      "special_flags": [],
+      "scheduled_dates": [
+        "2026-12-29",
+        "2026-12-30",
+        "2027-01-10"
+      ],
+      "last_scheduled_date": "2027-01-10",
+      "observed_showtime_dates": [
+        "2026-12-29"
+      ],
+      "hk_cinema_count": 1,
+      "showtimes_next_3d": 1,
+      "avg_showtimes_per_day": 1.0,
+      "hkmovie_total_showcount": 3,
+      "showtimes": [
+        {
+          "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
+          "cinema": "K11 Art House",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "日語",
+            "2D",
+            "I"
+          ],
+          "shows": [
+            {
+              "start_time": "2026-12-29T10:40:00+08:00",
+              "date": "2026-12-29",
+              "time": "10:40",
+              "house": "7院",
+              "price_hkd": 60,
+              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136496"
+            }
+          ]
+        }
+      ],
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:737984cb-60d7-4085-94e3-af58d1bd6da1",
@@ -1270,8 +2058,8 @@
       "hkmovie_total_showcount": 3,
       "showtimes": [],
       "first_seen": "2026-12-22T22:01:46+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:6a1b0442-d704-4e0c-ae1f-21837ad53f84",
@@ -1313,8 +2101,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "III",
             "日語",
+            "III",
             "2D"
           ],
           "shows": [
@@ -1330,8 +2118,8 @@
         }
       ],
       "first_seen": "2026-12-22T22:01:46+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:0328ceea-5a7b-4784-80e3-da943c3012eb",
@@ -1374,8 +2162,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "IIA",
             "日語",
+            "IIA",
             "2D"
           ],
           "shows": [
@@ -1391,68 +2179,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
-    },
-    {
-      "id": "hkmovie:bb96f1e5-3445-4a43-bd8d-4d9de233c298",
-      "uuid": "bb96f1e5-3445-4a43-bd8d-4d9de233c298",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "少女與戰車 最終章 ～第5話～",
-      "title_en": "GIRLS und PANZER das FINALE ~Chapter 5~",
-      "release_date": "2026-12-03",
-      "runtime_min": 54,
-      "rating": "I",
-      "language": null,
-      "subtitles": null,
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/bb96f1e5-3445-4a43-bd8d-4d9de233c298",
-      "poster_url": "https://storage.movie6.com/movie/96c7_V-15003_1795166508.jpg",
-      "short_note": null,
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "last_scheduled_date": "2026-12-30",
-      "observed_showtime_dates": [
-        "2026-12-29"
-      ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 1,
-      "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 2,
-      "showtimes": [
-        {
-          "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
-          "cinema": "K11 Art House",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "I",
-            "日語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2026-12-29T10:40:00+08:00",
-              "date": "2026-12-29",
-              "time": "10:40",
-              "house": "7院",
-              "price_hkd": 60,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=017&si=136496"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:575a966f-fbee-4a43-a3c7-dd0b10b217e6",
@@ -1486,8 +2214,8 @@
       "hkmovie_total_showcount": 2,
       "showtimes": [],
       "first_seen": "2026-12-19T20:09:20+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:ce8e53f3-2cfd-452f-a50e-4f92b49e1be5",
@@ -1528,8 +2256,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "III",
             "日語",
+            "III",
             "2D"
           ],
           "shows": [
@@ -1545,8 +2273,103 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
+    },
+    {
+      "id": "hkmovie:4dff485c-9a9e-483c-9c9b-3429525e4e2f",
+      "uuid": "4dff485c-9a9e-483c-9c9b-3429525e4e2f",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "[特典場]《遊戲王！次元的黑暗面》終極遊戲特典場",
+      "title_en": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS - Ultimate Game Special Screening",
+      "release_date": "1970-01-01",
+      "runtime_min": 130,
+      "rating": null,
+      "language": null,
+      "subtitles": null,
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/4dff485c-9a9e-483c-9c9b-3429525e4e2f",
+      "poster_url": null,
+      "short_note": null,
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "now_showing",
+      "special_flags": [
+        "特典場",
+        "特別場"
+      ],
+      "scheduled_dates": [
+        "2027-01-09"
+      ],
+      "last_scheduled_date": "2027-01-09",
+      "observed_showtime_dates": [
+        "2027-01-09"
+      ],
+      "hk_cinema_count": 1,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 2,
+      "showtimes": [
+        {
+          "cinema_id": "4324b79e-b551-4342-a81f-3f7f630f76c7",
+          "cinema": "the sky (奧海城)",
+          "district": 8,
+          "region": 1,
+          "versions": [
+            "特別場",
+            "日語",
+            "2D"
+          ],
+          "shows": [
+            {
+              "start_time": "2027-01-09T14:45:00+08:00",
+              "date": "2027-01-09",
+              "time": "14:45",
+              "house": "House 3",
+              "price_hkd": 90,
+              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=637632&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
+            }
+          ]
+        }
+      ],
+      "first_seen": "2026-12-29T06:29:02+08:00",
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
+    },
+    {
+      "id": "hkmovie:03eec759-bda8-4f50-af4e-51001fd631fe",
+      "uuid": "03eec759-bda8-4f50-af4e-51001fd631fe",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "新．幪面超人 (M+ Cinema Programmes)",
+      "title_en": "Shin Kamen Rider (M+ Cinema Programmes)",
+      "release_date": "2027-01-24",
+      "runtime_min": 121,
+      "rating": null,
+      "language": "日語（輔以中文及英文字幕）",
+      "subtitles": null,
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/03eec759-bda8-4f50-af4e-51001fd631fe",
+      "poster_url": "https://storage.movie6.com/movie/70fb7_poster_1798444932.jpg",
+      "short_note": "日語（輔以中文及英文字幕）",
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "opening_soon",
+      "special_flags": [],
+      "scheduled_dates": [],
+      "last_scheduled_date": null,
+      "observed_showtime_dates": [],
+      "hk_cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 1,
+      "showtimes": [],
+      "first_seen": "2026-12-24T14:05:31+08:00",
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:26db6f06-3b20-489d-a6ec-1d23612e8226",
@@ -1587,8 +2410,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "IIB",
             "日語",
+            "IIB",
             "2D"
           ],
           "shows": [
@@ -1604,76 +2427,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
-    },
-    {
-      "id": "hkmovie:03eec759-bda8-4f50-af4e-51001fd631fe",
-      "uuid": "03eec759-bda8-4f50-af4e-51001fd631fe",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "新．幪面超人 (M+ Cinema Programmes)",
-      "title_en": "Shin Kamen Rider (M+ Cinema Programmes)",
-      "release_date": "2027-01-24",
-      "runtime_min": 121,
-      "rating": null,
-      "language": "日語（輔以中文及英文字幕）",
-      "subtitles": null,
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/03eec759-bda8-4f50-af4e-51001fd631fe",
-      "poster_url": null,
-      "short_note": "日語（輔以中文及英文字幕）",
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "opening_soon",
-      "special_flags": [],
-      "scheduled_dates": [],
-      "last_scheduled_date": null,
-      "observed_showtime_dates": [],
-      "hk_cinema_count": 0,
-      "showtimes_next_3d": 0,
-      "avg_showtimes_per_day": 0.0,
-      "hkmovie_total_showcount": 1,
-      "showtimes": [],
-      "first_seen": "2026-12-24T14:05:31+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
-    },
-    {
-      "id": "hkmovie:3333705b-1e52-4996-8892-110ef7c1872c",
-      "uuid": "3333705b-1e52-4996-8892-110ef7c1872c",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "遊戲王：次元的黑暗面",
-      "title_en": null,
-      "release_date": "2027-01-07",
-      "runtime_min": 130,
-      "rating": "IIA",
-      "language": "日語,(中英文字幕)",
-      "subtitles": "中文,英文",
-      "genres": [
-        "動畫"
-      ],
-      "distributor": "羚邦娛樂有限公司",
-      "url": "https://hkmovie6.com/movie/3333705b-1e52-4996-8892-110ef7c1872c",
-      "poster_url": "https://storage.movie6.com/movie/5aa44_______B1_CMYK_HK_1797486254.jpg",
-      "short_note": "動畫 · 日語,(中英文字幕) · 字幕: 中文,英文",
-      "classification": "anime",
-      "classification_reason": "Genre: 動畫 · Language: 日語 · Distributor: 羚邦娛樂有限公司",
-      "status": "opening_soon",
-      "special_flags": [],
-      "scheduled_dates": [],
-      "last_scheduled_date": null,
-      "observed_showtime_dates": [],
-      "hk_cinema_count": 0,
-      "showtimes_next_3d": 0,
-      "avg_showtimes_per_day": 0.0,
-      "hkmovie_total_showcount": 0,
-      "showtimes": [],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:03fe5434-bfdb-4ab4-a41c-1c3b653911da",
@@ -1707,8 +2462,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-18T06:06:13+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:bfa7c6c3-67ac-4a09-8354-98fe89915330",
@@ -1742,8 +2497,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     },
     {
       "id": "hkmovie:a3432734-2538-49df-b29d-fc07dbe0e5a6",
@@ -1777,8 +2532,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2026-12-28T14:35:01+08:00",
-      "fetched_at": "2026-12-28T14:35:01+08:00"
+      "last_seen": "2026-12-29T06:29:02+08:00",
+      "fetched_at": "2026-12-29T06:29:02+08:00"
     }
   ]
 }
