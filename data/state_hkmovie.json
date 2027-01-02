@@ -1,18 +1,18 @@
 {
   "source": "hkmovie",
   "label": "HKMovie",
-  "last_success_at": "2027-01-02T03:53:25+08:00",
-  "last_attempt_at": "2027-01-02T03:53:25+08:00",
+  "last_success_at": "2027-01-02T14:17:25+08:00",
+  "last_attempt_at": "2027-01-02T14:17:25+08:00",
   "status": "ok",
   "stale": false,
   "error": null,
   "meta": {
-    "catalog_total": 194,
-    "details_fetched": 20,
+    "catalog_total": 193,
+    "details_fetched": 19,
     "cache_hits": 174,
     "detail_errors": 0,
     "anime_count": 7,
-    "possible_anime_count": 13
+    "possible_anime_count": 12
   },
   "seen_registry": {
     "hkmovie:dee6cf2f-ca5b-4b35-91de-c06a63ebd7b6": "2026-12-17T23:59:26+08:00",
@@ -199,8 +199,8 @@
           "region": 1,
           "versions": [
             "日語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -220,8 +220,8 @@
           "region": 1,
           "versions": [
             "日語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -241,8 +241,8 @@
           "region": 1,
           "versions": [
             "日語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -297,8 +297,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:dee6cf2f-ca5b-4b35-91de-c06a63ebd7b6",
@@ -398,8 +398,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:a03002d6-0381-4d6c-9329-0d11449acd3a",
@@ -440,10 +440,10 @@
       "observed_showtime_dates": [
         "2027-01-02"
       ],
-      "hk_cinema_count": 18,
-      "showtimes_next_3d": 24,
-      "avg_showtimes_per_day": 24.0,
-      "hkmovie_total_showcount": 148,
+      "hk_cinema_count": 9,
+      "showtimes_next_3d": 9,
+      "avg_showtimes_per_day": 9.0,
+      "hkmovie_total_showcount": 132,
       "showtimes": [
         {
           "cinema_id": "67fecad2-56a8-4a2e-8cab-a810797eb75b",
@@ -452,8 +452,8 @@
           "region": 1,
           "versions": [
             "粵語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -473,18 +473,10 @@
           "region": 1,
           "versions": [
             "粵語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T10:05:00+08:00",
-              "date": "2027-01-02",
-              "time": "10:05",
-              "house": "House 6",
-              "price_hkd": 60,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=022&si=49770"
-            },
             {
               "start_time": "2027-01-02T15:55:00+08:00",
               "date": "2027-01-02",
@@ -496,56 +488,14 @@
           ]
         },
         {
-          "cinema_id": "1afa81b6-7145-45c9-ab07-c13d083a3135",
-          "cinema": "Movie Town",
-          "district": 13,
-          "region": 2,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T09:30:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:30",
-              "house": "House FX 4",
-              "price_hkd": 60,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=014&si=119140"
-            }
-          ]
-        },
-        {
-          "cinema_id": "ec47af5d-18a8-41b9-9dd8-b0759d3a290c",
-          "cinema": "Festival Grand Cinema",
-          "district": 4,
-          "region": 1,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T09:10:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:10",
-              "house": "House 3",
-              "price_hkd": 60,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=012&si=168044"
-            }
-          ]
-        },
-        {
           "cinema_id": "807c7789-8972-4b16-bcb5-e128d251fe1a",
           "cinema": "STAR Cinema",
           "district": 12,
           "region": 2,
           "versions": [
             "粵語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
             {
@@ -565,18 +515,10 @@
           "region": 1,
           "versions": [
             "粵語",
-            "I",
-            "2D"
+            "2D",
+            "I"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T09:05:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:05",
-              "house": "House FX 3",
-              "price_hkd": 60,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243309"
-            },
             {
               "start_time": "2027-01-02T17:55:00+08:00",
               "date": "2027-01-02",
@@ -584,66 +526,6 @@
               "house": "House FX 3",
               "price_hkd": 100,
               "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243313"
-            }
-          ]
-        },
-        {
-          "cinema_id": "f2ecf4e8-c3dc-49f3-a61c-a76a7d0f5f58",
-          "cinema": "影藝戲院(青衣城)",
-          "district": 10,
-          "region": 2,
-          "versions": [
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T11:45:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:45",
-              "house": "4院",
-              "price_hkd": 60,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/115093"
-            }
-          ]
-        },
-        {
-          "cinema_id": "4324b79e-b551-4342-a81f-3f7f630f76c7",
-          "cinema": "the sky (奧海城)",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "粵語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T13:25:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:25",
-              "house": "House 4",
-              "price_hkd": 90,
-              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=640653&cinemaId=58001&lang=zh_TW&utm_f=hkmovie6app"
-            }
-          ]
-        },
-        {
-          "cinema_id": "78d03437-bb22-47da-9f57-3ee738048544",
-          "cinema": "StagE",
-          "district": 16,
-          "region": 2,
-          "versions": [
-            "粵語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T13:20:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:20",
-              "house": "House 1",
-              "price_hkd": 75,
-              "ticket_url": "https://www.bestarfilm.hk/seat?wapid=XYHK_WEB_PROD_S_MPS&scheduleId=640765&cinemaId=58002&lang=zh_TW&utm_f=hkmovie6app"
             }
           ]
         },
@@ -659,41 +541,12 @@
           ],
           "shows": [
             {
-              "start_time": "2027-01-02T09:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:00",
-              "house": "4院",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206621"
-            },
-            {
               "start_time": "2027-01-02T19:50:00+08:00",
               "date": "2027-01-02",
               "time": "19:50",
               "house": "3院",
               "price_hkd": 100,
               "ticket_url": "https://www.cinema.com.hk/hk/show/207913"
-            }
-          ]
-        },
-        {
-          "cinema_id": "c2980135-7e94-46be-8e12-c5eeb956aa86",
-          "cinema": "B+ cinema apm (觀塘)",
-          "district": 5,
-          "region": 1,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T13:10:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:10",
-              "house": "House 1",
-              "price_hkd": 90,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208565"
             }
           ]
         },
@@ -708,14 +561,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T09:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:00",
-              "house": "House 3",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207465"
-            },
             {
               "start_time": "2027-01-02T18:20:00+08:00",
               "date": "2027-01-02",
@@ -737,14 +582,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T09:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:00",
-              "house": "House 2",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/209239"
-            },
             {
               "start_time": "2027-01-02T18:05:00+08:00",
               "date": "2027-01-02",
@@ -777,69 +614,6 @@
           ]
         },
         {
-          "cinema_id": "34d06818-aefc-4a3a-8ccf-598127705798",
-          "cinema": "MOViE MOViE Cityplaza (太古城)",
-          "district": 1,
-          "region": 0,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T09:10:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:10",
-              "house": "House 2",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208098"
-            }
-          ]
-        },
-        {
-          "cinema_id": "15d1fa6f-70ab-4c1a-b223-b4ed24a34f60",
-          "cinema": "PREMIERE ELEMENTS",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T13:55:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:55",
-              "house": "House 10",
-              "price_hkd": 110,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208737"
-            }
-          ]
-        },
-        {
-          "cinema_id": "5c353b44-ce00-4bc2-a1ca-b970242f55cb",
-          "cinema": "GALA CINEMA (朗豪坊)",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T12:30:00+08:00",
-              "date": "2027-01-02",
-              "time": "12:30",
-              "house": "House 2",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208508"
-            }
-          ]
-        },
-        {
           "cinema_id": "332c990e-eef6-40a1-94d1-23f05dae735c",
           "cinema": "CANDY PARK BY CINEMA CITY (愉景新城)",
           "district": 15,
@@ -849,14 +623,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T12:30:00+08:00",
-              "date": "2027-01-02",
-              "time": "12:30",
-              "house": "House 3",
-              "price_hkd": 55,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=637717&utm_f=hkmovie6app"
-            },
             {
               "start_time": "2027-01-02T19:30:00+08:00",
               "date": "2027-01-02",
@@ -869,8 +635,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:049adfc9-3461-4b41-bdeb-e9753ba787fe",
@@ -907,10 +673,10 @@
       "observed_showtime_dates": [
         "2027-01-02"
       ],
-      "hk_cinema_count": 16,
-      "showtimes_next_3d": 31,
-      "avg_showtimes_per_day": 31.0,
-      "hkmovie_total_showcount": 115,
+      "hk_cinema_count": 12,
+      "showtimes_next_3d": 15,
+      "avg_showtimes_per_day": 15.0,
+      "hkmovie_total_showcount": 98,
       "showtimes": [
         {
           "cinema_id": "7ef4dcd9-f900-4335-ab7c-e15f60beaddb",
@@ -922,14 +688,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T11:55:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:55",
-              "house": "2院",
-              "price_hkd": 40,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/114823"
-            },
             {
               "start_time": "2027-01-02T15:25:00+08:00",
               "date": "2027-01-02",
@@ -979,14 +737,6 @@
           ],
           "shows": [
             {
-              "start_time": "2027-01-02T14:10:00+08:00",
-              "date": "2027-01-02",
-              "time": "14:10",
-              "house": "6院",
-              "price_hkd": 80,
-              "ticket_url": "https://cinearthouse.com.hk/hk/show/115107"
-            },
-            {
               "start_time": "2027-01-02T20:00:00+08:00",
               "date": "2027-01-02",
               "time": "20:00",
@@ -1017,35 +767,6 @@
           ]
         },
         {
-          "cinema_id": "f014532e-2605-4bd3-8054-b288ba458518",
-          "cinema": "MOViE MOViE Pacific Place (金鐘)",
-          "district": 3,
-          "region": 0,
-          "versions": [
-            "英語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T09:50:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:50",
-              "house": "House 5",
-              "price_hkd": 80,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208925"
-            },
-            {
-              "start_time": "2027-01-02T13:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:00",
-              "house": "House 4",
-              "price_hkd": 130,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208494"
-            }
-          ]
-        },
-        {
           "cinema_id": "b4498f2d-e64f-4d67-ab6c-e2f9e11fda80",
           "cinema": "B+ cinema MOKO (旺角東)",
           "district": 8,
@@ -1056,22 +777,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T11:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:00",
-              "house": "3院",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207909"
-            },
-            {
-              "start_time": "2027-01-02T13:05:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:05",
-              "house": "4院",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/206623"
-            },
             {
               "start_time": "2027-01-02T17:30:00+08:00",
               "date": "2027-01-02",
@@ -1094,14 +799,6 @@
           ],
           "shows": [
             {
-              "start_time": "2027-01-02T10:10:00+08:00",
-              "date": "2027-01-02",
-              "time": "10:10",
-              "house": "House 4",
-              "price_hkd": 80,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207497"
-            },
-            {
               "start_time": "2027-01-02T17:50:00+08:00",
               "date": "2027-01-02",
               "time": "17:50",
@@ -1122,14 +819,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T11:05:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:05",
-              "house": "House 1",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208564"
-            },
             {
               "start_time": "2027-01-02T15:10:00+08:00",
               "date": "2027-01-02",
@@ -1152,14 +841,6 @@
           ],
           "shows": [
             {
-              "start_time": "2027-01-02T11:15:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:15",
-              "house": "House 2",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208699"
-            },
-            {
               "start_time": "2027-01-02T16:15:00+08:00",
               "date": "2027-01-02",
               "time": "16:15",
@@ -1178,27 +859,6 @@
           ]
         },
         {
-          "cinema_id": "c2114b98-6de4-4fbe-b097-9b0b364ab77c",
-          "cinema": "百老匯戲院 - 荃灣",
-          "district": 15,
-          "region": 2,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T09:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:00",
-              "house": "House 1",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/209079"
-            }
-          ]
-        },
-        {
           "cinema_id": "08190020-0e08-4dd5-b44f-59bacfb0728c",
           "cinema": "MY CINEMA YOHO MALL",
           "district": 17,
@@ -1209,14 +869,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T11:15:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:15",
-              "house": "House 7",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208004"
-            },
             {
               "start_time": "2027-01-02T15:30:00+08:00",
               "date": "2027-01-02",
@@ -1257,76 +909,6 @@
           ]
         },
         {
-          "cinema_id": "34d06818-aefc-4a3a-8ccf-598127705798",
-          "cinema": "MOViE MOViE Cityplaza (太古城)",
-          "district": 1,
-          "region": 0,
-          "versions": [
-            "粵語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T11:15:00+08:00",
-              "date": "2027-01-02",
-              "time": "11:15",
-              "house": "House 4",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208111"
-            }
-          ]
-        },
-        {
-          "cinema_id": "15d1fa6f-70ab-4c1a-b223-b4ed24a34f60",
-          "cinema": "PREMIERE ELEMENTS",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "英語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T09:50:00+08:00",
-              "date": "2027-01-02",
-              "time": "09:50",
-              "house": "House 12",
-              "price_hkd": 60,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/208744"
-            },
-            {
-              "start_time": "2027-01-02T13:15:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:15",
-              "house": "House 11",
-              "price_hkd": 110,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207554"
-            }
-          ]
-        },
-        {
-          "cinema_id": "bb7815ff-758c-4b70-9a61-094878710fdb",
-          "cinema": "Cinema City 柴灣",
-          "district": 1,
-          "region": 0,
-          "versions": [
-            "粵語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T13:50:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:50",
-              "house": "House 1",
-              "price_hkd": 58,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55001&scheduleId=637744&utm_f=hkmovie6app"
-            }
-          ]
-        },
-        {
           "cinema_id": "332c990e-eef6-40a1-94d1-23f05dae735c",
           "cinema": "CANDY PARK BY CINEMA CITY (愉景新城)",
           "district": 15,
@@ -1336,14 +918,6 @@
             "2D"
           ],
           "shows": [
-            {
-              "start_time": "2027-01-02T12:50:00+08:00",
-              "date": "2027-01-02",
-              "time": "12:50",
-              "house": "House 2",
-              "price_hkd": 55,
-              "ticket_url": "https://www.cinemacity.com.hk/seat?wapid=CICI_WEB_PROD_S_MPS&cinemaId=55002&scheduleId=637718&utm_f=hkmovie6app"
-            },
             {
               "start_time": "2027-01-02T17:05:00+08:00",
               "date": "2027-01-02",
@@ -1377,8 +951,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:4c06c8d8-4b41-40d2-a39f-44ba0283b852",
@@ -1419,11 +993,11 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
-            "IIA",
             "2D",
-            "國語",
-            "粵語"
+            "IIA",
+            "粵語",
+            "日語",
+            "國語"
           ],
           "shows": [
             {
@@ -1438,8 +1012,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:3333705b-1e52-4996-8892-110ef7c1872c",
@@ -1488,8 +1062,8 @@
           "district": 15,
           "region": 2,
           "versions": [
-            "特別場",
             "日語",
+            "特別場",
             "2D"
           ],
           "shows": [
@@ -1509,8 +1083,8 @@
           "district": 13,
           "region": 2,
           "versions": [
-            "特別場",
             "日語",
+            "特別場",
             "2D"
           ],
           "shows": [
@@ -1530,8 +1104,8 @@
           "district": 12,
           "region": 2,
           "versions": [
-            "特別場",
             "日語",
+            "特別場",
             "2D"
           ],
           "shows": [
@@ -1551,10 +1125,10 @@
           "district": 5,
           "region": 1,
           "versions": [
-            "日語",
-            "特別場",
             "IIA",
-            "2D"
+            "日語",
+            "2D",
+            "特別場"
           ],
           "shows": [
             {
@@ -1569,93 +1143,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
-    },
-    {
-      "id": "hkmovie:bb96f1e5-3445-4a43-bd8d-4d9de233c298",
-      "uuid": "bb96f1e5-3445-4a43-bd8d-4d9de233c298",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "少女與戰車 最終章 ～第5話～",
-      "title_en": "GIRLS und PANZER das FINALE ~Chapter 5~",
-      "release_date": "2026-12-03",
-      "runtime_min": 54,
-      "rating": "I",
-      "language": null,
-      "subtitles": null,
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/bb96f1e5-3445-4a43-bd8d-4d9de233c298",
-      "poster_url": "https://storage.movie6.com/movie/96c7_V-15003_1795166508.jpg",
-      "short_note": null,
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-09",
-        "2027-01-10"
-      ],
-      "last_scheduled_date": "2027-01-10",
-      "observed_showtime_dates": [
-        "2027-01-02"
-      ],
-      "hk_cinema_count": 2,
-      "showtimes_next_3d": 2,
-      "avg_showtimes_per_day": 2.0,
-      "hkmovie_total_showcount": 13,
-      "showtimes": [
-        {
-          "cinema_id": "95ce3a36-54d9-4e36-b5e8-918a3b8988ac",
-          "cinema": "MCL 德福戲院",
-          "district": 5,
-          "region": 1,
-          "versions": [
-            "日語",
-            "I",
-            "MX4D",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T14:15:00+08:00",
-              "date": "2027-01-02",
-              "time": "14:15",
-              "house": "House 1",
-              "price_hkd": 180,
-              "ticket_url": "http://www.mclcinema.com/MCLSelectSeat.aspx?visLang=1&ci=005&si=243246"
-            }
-          ]
-        },
-        {
-          "cinema_id": "5c353b44-ce00-4bc2-a1ca-b970242f55cb",
-          "cinema": "GALA CINEMA (朗豪坊)",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "4DX",
-            "日語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T10:30:00+08:00",
-              "date": "2027-01-02",
-              "time": "10:30",
-              "house": "4DX",
-              "price_hkd": 180,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/207799"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:1fbfcd32-82b3-44d3-9de9-3072a17217f8",
@@ -1700,8 +1189,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "日語",
             "IIA",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1721,8 +1210,8 @@
           "district": 5,
           "region": 1,
           "versions": [
-            "日語",
             "IIA",
+            "日語",
             "2D"
           ],
           "shows": [
@@ -1738,8 +1227,46 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
+    },
+    {
+      "id": "hkmovie:bb96f1e5-3445-4a43-bd8d-4d9de233c298",
+      "uuid": "bb96f1e5-3445-4a43-bd8d-4d9de233c298",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "少女與戰車 最終章 ～第5話～",
+      "title_en": "GIRLS und PANZER das FINALE ~Chapter 5~",
+      "release_date": "2026-12-03",
+      "runtime_min": 54,
+      "rating": "I",
+      "language": null,
+      "subtitles": null,
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/bb96f1e5-3445-4a43-bd8d-4d9de233c298",
+      "poster_url": "https://storage.movie6.com/movie/96c7_V-15003_1795166508.jpg",
+      "short_note": null,
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "now_showing",
+      "special_flags": [],
+      "scheduled_dates": [
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "last_scheduled_date": "2027-01-10",
+      "observed_showtime_dates": [],
+      "hk_cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 11,
+      "showtimes": [],
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:2ceaa07f-bfbc-44b3-9e9f-e9ec59c400a2",
@@ -1774,10 +1301,10 @@
       "observed_showtime_dates": [
         "2027-01-02"
       ],
-      "hk_cinema_count": 2,
-      "showtimes_next_3d": 3,
-      "avg_showtimes_per_day": 3.0,
-      "hkmovie_total_showcount": 6,
+      "hk_cinema_count": 1,
+      "showtimes_next_3d": 2,
+      "avg_showtimes_per_day": 2.0,
+      "hkmovie_total_showcount": 5,
       "showtimes": [
         {
           "cinema_id": "15d1fa6f-70ab-4c1a-b223-b4ed24a34f60",
@@ -1785,8 +1312,8 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "特別場",
             "日語",
+            "特別場",
             "I",
             "2D"
           ],
@@ -1808,33 +1335,123 @@
               "ticket_url": "https://www.cinema.com.hk/hk/show/207801"
             }
           ]
-        },
+        }
+      ],
+      "first_seen": "2026-12-17T23:59:26+08:00",
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
+    },
+    {
+      "id": "hkmovie:8dcd8611-1105-4164-a7f8-8cede6fa2e46",
+      "uuid": "8dcd8611-1105-4164-a7f8-8cede6fa2e46",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "愛美麗的奇幻世界",
+      "title_en": "Little Amélie",
+      "release_date": "2026-12-03",
+      "runtime_min": 77,
+      "rating": "I",
+      "language": "法語,(中英文字幕)",
+      "subtitles": "中文,英文",
+      "genres": [
+        "劇情",
+        "動畫"
+      ],
+      "distributor": "安樂影片有限公司",
+      "url": "https://hkmovie6.com/movie/8dcd8611-1105-4164-a7f8-8cede6fa2e46",
+      "poster_url": "https://storage.movie6.com/movie/359a4___Poster_1793613054.jpg",
+      "short_note": "劇情 / 動畫 · 法語,(中英文字幕) · 字幕: 中文,英文",
+      "classification": "anime",
+      "classification_reason": "Genre: 動畫 · Language: 日語",
+      "status": "now_showing",
+      "special_flags": [],
+      "scheduled_dates": [
+        "2027-01-04"
+      ],
+      "last_scheduled_date": "2027-01-04",
+      "observed_showtime_dates": [
+        "2027-01-04"
+      ],
+      "hk_cinema_count": 1,
+      "showtimes_next_3d": 3,
+      "avg_showtimes_per_day": 3.0,
+      "hkmovie_total_showcount": 3,
+      "showtimes": [
         {
-          "cinema_id": "5c353b44-ce00-4bc2-a1ca-b970242f55cb",
-          "cinema": "GALA CINEMA (朗豪坊)",
+          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
+          "cinema": "百老匯電影中心",
           "district": 8,
           "region": 1,
           "versions": [
-            "特別場",
+            "法語",
             "日語",
             "I",
             "2D"
           ],
           "shows": [
             {
-              "start_time": "2027-01-02T12:30:00+08:00",
-              "date": "2027-01-02",
-              "time": "12:30",
+              "start_time": "2027-01-04T14:10:00+08:00",
+              "date": "2027-01-04",
+              "time": "14:10",
+              "house": "House 4",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/209112"
+            },
+            {
+              "start_time": "2027-01-04T16:10:00+08:00",
+              "date": "2027-01-04",
+              "time": "16:10",
+              "house": "House 1",
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/209096"
+            },
+            {
+              "start_time": "2027-01-04T19:00:00+08:00",
+              "date": "2027-01-04",
+              "time": "19:00",
               "house": "House 3",
-              "price_hkd": 140,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/204827"
+              "price_hkd": 100,
+              "ticket_url": "https://www.cinema.com.hk/hk/show/209109"
             }
           ]
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
+    },
+    {
+      "id": "hkmovie:737984cb-60d7-4085-94e3-af58d1bd6da1",
+      "uuid": "737984cb-60d7-4085-94e3-af58d1bd6da1",
+      "source": "hkmovie",
+      "source_label": "HKMovie",
+      "title_zh": "睡著吻別醒來擁抱 (bcSunday)",
+      "title_en": "Asako I & 2 (bcSunday)",
+      "release_date": "2026-12-20",
+      "runtime_min": 120,
+      "rating": null,
+      "language": "日語",
+      "subtitles": "中文,英文",
+      "genres": [],
+      "distributor": null,
+      "url": "https://hkmovie6.com/movie/737984cb-60d7-4085-94e3-af58d1bd6da1",
+      "poster_url": "https://storage.movie6.com/movie/asakoi2bcsunday_1797923384.jpg",
+      "short_note": "日語 · 字幕: 中文,英文",
+      "classification": "possible_anime",
+      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
+      "status": "now_showing",
+      "special_flags": [],
+      "scheduled_dates": [],
+      "last_scheduled_date": null,
+      "observed_showtime_dates": [],
+      "hk_cinema_count": 0,
+      "showtimes_next_3d": 0,
+      "avg_showtimes_per_day": 0.0,
+      "hkmovie_total_showcount": 3,
+      "showtimes": [],
+      "first_seen": "2026-12-22T22:01:46+08:00",
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:cd430b26-abbe-4005-88c0-43a86b3a79b1",
@@ -1914,87 +1531,8 @@
         }
       ],
       "first_seen": "2026-12-31T03:33:07+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
-    },
-    {
-      "id": "hkmovie:8dcd8611-1105-4164-a7f8-8cede6fa2e46",
-      "uuid": "8dcd8611-1105-4164-a7f8-8cede6fa2e46",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "愛美麗的奇幻世界",
-      "title_en": "Little Amélie",
-      "release_date": "2026-12-03",
-      "runtime_min": 77,
-      "rating": "I",
-      "language": "法語,(中英文字幕)",
-      "subtitles": "中文,英文",
-      "genres": [
-        "劇情",
-        "動畫"
-      ],
-      "distributor": "安樂影片有限公司",
-      "url": "https://hkmovie6.com/movie/8dcd8611-1105-4164-a7f8-8cede6fa2e46",
-      "poster_url": "https://storage.movie6.com/movie/359a4___Poster_1793613054.jpg",
-      "short_note": "劇情 / 動畫 · 法語,(中英文字幕) · 字幕: 中文,英文",
-      "classification": "anime",
-      "classification_reason": "Genre: 動畫 · Language: 日語",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2027-01-04"
-      ],
-      "last_scheduled_date": "2027-01-04",
-      "observed_showtime_dates": [
-        "2027-01-04"
-      ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 3,
-      "avg_showtimes_per_day": 3.0,
-      "hkmovie_total_showcount": 3,
-      "showtimes": [
-        {
-          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
-          "cinema": "百老匯電影中心",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "法語",
-            "日語",
-            "I",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-04T14:10:00+08:00",
-              "date": "2027-01-04",
-              "time": "14:10",
-              "house": "House 4",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/209112"
-            },
-            {
-              "start_time": "2027-01-04T16:10:00+08:00",
-              "date": "2027-01-04",
-              "time": "16:10",
-              "house": "House 1",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/209096"
-            },
-            {
-              "start_time": "2027-01-04T19:00:00+08:00",
-              "date": "2027-01-04",
-              "time": "19:00",
-              "house": "House 3",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/209109"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:6a1b0442-d704-4e0c-ae1f-21837ad53f84",
@@ -2053,41 +1591,8 @@
         }
       ],
       "first_seen": "2026-12-22T22:01:46+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
-    },
-    {
-      "id": "hkmovie:737984cb-60d7-4085-94e3-af58d1bd6da1",
-      "uuid": "737984cb-60d7-4085-94e3-af58d1bd6da1",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "睡著吻別醒來擁抱 (bcSunday)",
-      "title_en": "Asako I & 2 (bcSunday)",
-      "release_date": "2026-12-20",
-      "runtime_min": 120,
-      "rating": null,
-      "language": "日語",
-      "subtitles": "中文,英文",
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/737984cb-60d7-4085-94e3-af58d1bd6da1",
-      "poster_url": "https://storage.movie6.com/movie/asakoi2bcsunday_1797923384.jpg",
-      "short_note": "日語 · 字幕: 中文,英文",
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [],
-      "last_scheduled_date": null,
-      "observed_showtime_dates": [],
-      "hk_cinema_count": 0,
-      "showtimes_next_3d": 0,
-      "avg_showtimes_per_day": 0.0,
-      "hkmovie_total_showcount": 3,
-      "showtimes": [],
-      "first_seen": "2026-12-22T22:01:46+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:ce8e53f3-2cfd-452f-a50e-4f92b49e1be5",
@@ -2145,8 +1650,8 @@
         }
       ],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:575a966f-fbee-4a43-a3c7-dd0b10b217e6",
@@ -2190,9 +1695,9 @@
           "district": 8,
           "region": 1,
           "versions": [
-            "特別場",
-            "IIB",
             "日語",
+            "IIB",
+            "特別場",
             "2D"
           ],
           "shows": [
@@ -2208,8 +1713,8 @@
         }
       ],
       "first_seen": "2026-12-19T20:09:20+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:03eec759-bda8-4f50-af4e-51001fd631fe",
@@ -2241,67 +1746,8 @@
       "hkmovie_total_showcount": 1,
       "showtimes": [],
       "first_seen": "2026-12-24T14:05:31+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
-    },
-    {
-      "id": "hkmovie:0328ceea-5a7b-4784-80e3-da943c3012eb",
-      "uuid": "0328ceea-5a7b-4784-80e3-da943c3012eb",
-      "source": "hkmovie",
-      "source_label": "HKMovie",
-      "title_zh": "青春末世物語 (bc30)",
-      "title_en": "Happyend (bc30)",
-      "release_date": "2026-12-11",
-      "runtime_min": 113,
-      "rating": "IIA",
-      "language": "日語,(中英文字幕)",
-      "subtitles": "中文、英文字幕",
-      "genres": [],
-      "distributor": null,
-      "url": "https://hkmovie6.com/movie/0328ceea-5a7b-4784-80e3-da943c3012eb",
-      "poster_url": "https://storage.movie6.com/movie/1fb04_programvA_456972d1-f0fb-449a-b167-8bc841014369_1790583396.jpg",
-      "short_note": "日語,(中英文字幕) · 字幕: 中文、英文字幕",
-      "classification": "possible_anime",
-      "classification_reason": "Language: 日語 · Genre not listed on HKMovie",
-      "status": "now_showing",
-      "special_flags": [],
-      "scheduled_dates": [
-        "2027-01-02"
-      ],
-      "last_scheduled_date": "2027-01-02",
-      "observed_showtime_dates": [
-        "2027-01-02"
-      ],
-      "hk_cinema_count": 1,
-      "showtimes_next_3d": 1,
-      "avg_showtimes_per_day": 1.0,
-      "hkmovie_total_showcount": 1,
-      "showtimes": [
-        {
-          "cinema_id": "7a093cb9-fbc8-4264-a84e-8a69c3126d8a",
-          "cinema": "百老匯電影中心",
-          "district": 8,
-          "region": 1,
-          "versions": [
-            "IIA",
-            "日語",
-            "2D"
-          ],
-          "shows": [
-            {
-              "start_time": "2027-01-02T13:00:00+08:00",
-              "date": "2027-01-02",
-              "time": "13:00",
-              "house": "House 4",
-              "price_hkd": 100,
-              "ticket_url": "https://www.cinema.com.hk/hk/show/197754"
-            }
-          ]
-        }
-      ],
-      "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:03fe5434-bfdb-4ab4-a41c-1c3b653911da",
@@ -2335,8 +1781,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-18T06:06:13+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:bfa7c6c3-67ac-4a09-8354-98fe89915330",
@@ -2370,8 +1816,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     },
     {
       "id": "hkmovie:a3432734-2538-49df-b29d-fc07dbe0e5a6",
@@ -2405,8 +1851,8 @@
       "hkmovie_total_showcount": 0,
       "showtimes": [],
       "first_seen": "2026-12-17T23:59:26+08:00",
-      "last_seen": "2027-01-02T03:53:25+08:00",
-      "fetched_at": "2027-01-02T03:53:25+08:00"
+      "last_seen": "2027-01-02T14:17:25+08:00",
+      "fetched_at": "2027-01-02T14:17:25+08:00"
     }
   ]
 }
